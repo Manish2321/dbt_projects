@@ -1,0 +1,1647 @@
+==================== 2026-01-08T23:39:19.606145Z | 7fc65239-0ffc-4484-b33b-80dc26651cd7 ====================
+23:39:19.606323 [info ]: Starting dbt LSP server
+23:39:19.606362 [info ]: Connecting to LSP client on port 8000
+23:39:19.606559 [info ]: Successfully connected to LSP client
+23:39:19.606568 [info ]: Creating LSP service...
+23:39:19.661724 [info ]: Creating LSP server...
+23:39:19.661746 [info ]: Starting LSP server...
+23:39:19.674122 [info ]: Started loading project
+23:39:19.679380 [info ]: Loading ~/.dbt/profiles.yml
+23:39:20.056293 [info ]: Started parsing
+23:39:20.084385 [info ]: Finished loading project [  0.41s]
+23:39:20.090702 [info ]: Finished parsing [  0.03s]
+23:39:20.091192 [info ]: Cached model count updated: 0 models (estimate)
+23:39:20.091202 [info ]: Cached model count updated: 0 models (accurate)
+23:39:20.091349 [info ]: Started scheduling
+23:39:20.091641 [info ]: Finished scheduling [  0.00s]
+23:39:20.240067 [info ]: Started building task graph
+23:39:20.240299 [info ]: Finished building task graph [  0.00s]
+23:39:20.243702 [info ]: Cached model count updated: 0 models (accurate)
+23:39:20.268849 [info ]: Loading ~/.dbt/profiles.yml
+23:39:20.275533 [info ]: Started loading project
+23:39:20.276476 [info ]: Loading ~/.dbt/profiles.yml
+23:39:20.279326 [info ]: Started loading project
+23:39:20.279666 [info ]: Loading ~/.dbt/profiles.yml
+23:39:20.279715 [info ]: Finished loading project [  0.00s]
+23:39:20.484521 [info ]: Started parsing
+23:39:20.514770 [info ]: Finished loading project [  0.24s]
+23:39:20.517606 [info ]: Finished parsing [  0.03s]
+23:39:20.518195 [info ]: Cached model count updated: 0 models (estimate)
+23:39:20.518211 [info ]: Cached model count updated: 0 models (accurate)
+23:39:20.518239 [info ]: Started scheduling
+23:39:20.518295 [info ]: Finished scheduling [  0.00s]
+23:39:20.645287 [info ]: Started building task graph
+23:39:20.645341 [info ]: Finished building task graph [  0.00s]
+23:39:20.648593 [info ]: Cached model count updated: 0 models (accurate)
+23:39:22.443784 [info ]: Started loading project
+23:39:22.444606 [info ]: Loading ~/.dbt/profiles.yml
+23:39:22.449350 [info ]: Started loading project
+23:39:22.449999 [info ]: Loading ~/.dbt/profiles.yml
+23:39:22.450039 [info ]: Finished loading project [  0.01s]
+23:39:22.662333 [info ]: Started parsing
+23:39:22.687982 [info ]: Finished loading project [  0.24s]
+23:39:22.690891 [info ]: Finished parsing [  0.03s]
+23:39:22.691113 [info ]: Cached model count updated: 0 models (estimate)
+23:39:22.691122 [info ]: Cached model count updated: 0 models (accurate)
+23:39:22.691134 [info ]: Started scheduling
+23:39:22.691156 [info ]: Finished scheduling [  0.00s]
+23:39:22.806398 [info ]: Started building task graph
+23:39:22.806431 [info ]: Finished building task graph [  0.00s]
+23:39:22.811993 [info ]: Cached model count updated: 0 models (accurate)
+23:39:48.068197 [info ]: Started loading project
+23:39:48.070870 [info ]: Loading ~/.dbt/profiles.yml
+23:39:48.074890 [info ]: Started loading project
+23:39:48.075158 [info ]: Loading ~/.dbt/profiles.yml
+23:39:48.075179 [info ]: Finished loading project [  0.01s]
+23:39:48.307057 [info ]: Started parsing
+23:39:48.337176 [info ]: Finished loading project [  0.26s]
+23:39:48.341852 [info ]: Finished parsing [  0.03s]
+23:39:48.342096 [info ]: Cached model count updated: 1 models (estimate)
+23:39:48.342104 [info ]: Cached model count updated: 1 models (accurate)
+23:39:48.342128 [info ]: Started scheduling
+23:39:48.342150 [info ]: Finished scheduling [  0.00s]
+23:39:48.494376 [info ]: Started building task graph
+23:39:48.494421 [info ]: Finished building task graph [  0.00s]
+23:39:48.503238 [info ]: Cached model count updated: 1 models (accurate)
+23:39:56.175744 [info ]: Started loading project
+23:39:56.176710 [info ]: Loading ~/.dbt/profiles.yml
+23:39:56.185040 [info ]: Started parsing
+23:39:56.208740 [info ]: Finished loading project [  0.03s]
+23:39:56.212105 [error]: dbt1005: Source 'retail_bronze.products_raw' not found in project. Searched for 'products_raw'
+  --> models/bronze/silver/silver_products.sql:8:6
+23:39:56.213944 [info ]: Cached model count updated: 1 models (estimate)
+23:39:56.213955 [info ]: Cached model count updated: 1 models (accurate)
+23:39:56.213999 [info ]: Started scheduling
+23:39:56.214482 [info ]: Finished scheduling [  0.00s]
+23:39:56.353316 [info ]: Started building task graph
+23:39:56.353574 [info ]: Finished building task graph [  0.00s]
+23:39:56.355159 [info ]: Started rendering (1 nodes)
+23:39:56.355234 [info ]: Started model ANALYTICS_netflix_bronze.silver_products
+23:39:56.355272 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_products
+23:39:56.355325 [info ]: Finished parsing [  0.17s]
+23:39:56.356215 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_products [error]
+23:39:56.356223 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+23:39:56.356238 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: retail_bronze, table name: products_raw
+(in models/bronze/silver/silver_products.sql:8:6)
+  --> models/bronze/silver/silver_products.sql:8:6
+23:39:56.356274 [info ]: Started analyzing (1 nodes)
+23:39:56.356278 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_products
+23:39:56.356301 [info ]:     Failed [-------] model ANALYTICS_netflix_bronze.silver_products (table)
+23:39:56.356314 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_products [skipped]
+23:39:56.356317 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+23:39:56.356405 [debug]: Incremental compilation - 1 nodes selected: {"model.netflix.silver_products"}
+23:39:56.359994 [info ]: Cached model count updated: 1 models (accurate)
+23:40:25.721352 [info ]: Started loading project
+23:40:25.722259 [info ]: Loading ~/.dbt/profiles.yml
+23:40:25.726813 [info ]: Started loading project
+23:40:25.727151 [info ]: Loading ~/.dbt/profiles.yml
+23:40:25.727176 [info ]: Finished loading project [  0.01s]
+23:40:25.947245 [info ]: Started parsing
+23:40:25.988663 [info ]: Finished loading project [  0.26s]
+23:40:25.993104 [error]: dbt1005: Source 'retail_bronze.products_raw' not found in project. Searched for 'products_raw'
+  --> models/bronze/silver/silver_products.sql:8:6
+23:40:25.993434 [info ]: Cached model count updated: 2 models (estimate)
+23:40:25.993439 [info ]: Cached model count updated: 2 models (accurate)
+23:40:25.993485 [info ]: Started scheduling
+23:40:25.993514 [info ]: Finished scheduling [  0.00s]
+23:40:26.137948 [info ]: Started building task graph
+23:40:26.138006 [info ]: Finished building task graph [  0.00s]
+23:40:26.138097 [info ]: Started rendering (1 nodes)
+23:40:26.138110 [info ]: Started model ANALYTICS_netflix_bronze.silver_products
+23:40:26.138118 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_products
+23:40:26.138168 [info ]: Finished parsing [  0.19s]
+23:40:26.138570 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_products [error]
+23:40:26.138579 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+23:40:26.138600 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: retail_bronze, table name: products_raw
+(in models/bronze/silver/silver_products.sql:8:6)
+  --> models/bronze/silver/silver_products.sql:8:6
+23:40:26.138624 [info ]: Started analyzing (1 nodes)
+23:40:26.138630 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_products
+23:40:26.138649 [info ]:     Failed [-------] model ANALYTICS_netflix_bronze.silver_products (table)
+23:40:26.138662 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_products [skipped]
+23:40:26.138666 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+23:40:26.142568 [info ]: Cached model count updated: 2 models (accurate)
+23:40:33.247784 [info ]: Started loading project
+23:40:33.248782 [info ]: Loading ~/.dbt/profiles.yml
+23:40:33.256140 [info ]: Started parsing
+23:40:33.283028 [info ]: Finished loading project [  0.04s]
+23:40:33.286480 [error]: dbt1005: Source 'retail_bronze.products_raw' not found in project. Searched for 'products_raw'
+  --> models/bronze/silver/silver_products.sql:8:6
+23:40:33.286506 [error]: dbt1005: Source 'retail_bronze.stores_raw' not found in project. Searched for 'stores_raw'
+  --> models/bronze/silver/silver_stores.sql:8:6
+23:40:33.287923 [info ]: Cached model count updated: 2 models (estimate)
+23:40:33.287936 [info ]: Cached model count updated: 2 models (accurate)
+23:40:33.287967 [info ]: Started scheduling
+23:40:33.288019 [info ]: Finished scheduling [  0.00s]
+23:40:33.426617 [info ]: Started building task graph
+23:40:33.426687 [info ]: Finished building task graph [  0.00s]
+23:40:33.426830 [info ]: Started rendering (1 nodes)
+23:40:33.426847 [info ]: Started model ANALYTICS_netflix_bronze.silver_stores
+23:40:33.426855 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_stores
+23:40:33.426908 [info ]: Finished parsing [  0.17s]
+23:40:33.427284 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [error]
+23:40:33.427291 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+23:40:33.427307 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: retail_bronze, table name: stores_raw
+(in models/bronze/silver/silver_stores.sql:8:6)
+  --> models/bronze/silver/silver_stores.sql:8:6
+23:40:33.427320 [info ]: Started analyzing (1 nodes)
+23:40:33.427322 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_stores
+23:40:33.427334 [info ]:     Failed [-------] model ANALYTICS_netflix_bronze.silver_stores (table)
+23:40:33.427344 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [skipped]
+23:40:33.427348 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+23:40:33.427386 [debug]: Incremental compilation - 1 nodes selected: {"model.netflix.silver_stores"}
+23:40:33.431384 [info ]: Cached model count updated: 2 models (accurate)
+23:40:58.035620 [info ]: Started loading project
+23:40:58.042057 [info ]: Loading ~/.dbt/profiles.yml
+23:40:58.046665 [info ]: Started loading project
+23:40:58.047082 [info ]: Loading ~/.dbt/profiles.yml
+23:40:58.047115 [info ]: Finished loading project [  0.01s]
+23:40:58.305661 [info ]: Started parsing
+23:40:58.447118 [info ]: Finished loading project [  0.40s]
+23:40:58.452647 [error]: dbt1005: Source 'retail_bronze.products_raw' not found in project. Searched for 'products_raw'
+  --> models/bronze/silver/silver_products.sql:8:6
+23:40:58.452670 [error]: dbt1005: Source 'retail_bronze.stores_raw' not found in project. Searched for 'stores_raw'
+  --> models/bronze/silver/silver_stores.sql:8:6
+23:40:58.453051 [info ]: Cached model count updated: 3 models (estimate)
+23:40:58.453057 [info ]: Cached model count updated: 3 models (accurate)
+23:40:58.453087 [info ]: Started scheduling
+23:40:58.453124 [info ]: Finished scheduling [  0.00s]
+23:40:58.581730 [info ]: Started building task graph
+23:40:58.581803 [info ]: Finished building task graph [  0.00s]
+23:40:58.581898 [info ]: Started rendering (2 nodes)
+23:40:58.581912 [info ]: Started model ANALYTICS_netflix_bronze.silver_stores
+23:40:58.581920 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_stores
+23:40:58.581935 [info ]: Started model ANALYTICS_netflix_bronze.silver_products
+23:40:58.581952 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_products
+23:40:58.581969 [info ]: Finished parsing [  0.28s]
+23:40:58.582415 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_products [error]
+23:40:58.582440 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: retail_bronze, table name: products_raw
+(in models/bronze/silver/silver_products.sql:8:6)
+  --> models/bronze/silver/silver_products.sql:8:6
+23:40:58.582469 [info ]: Started analyzing (2 nodes)
+23:40:58.582473 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_products
+23:40:58.582489 [info ]:     Failed [-------] model ANALYTICS_netflix_bronze.silver_products (table)
+23:40:58.582501 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_products [skipped]
+23:40:58.582523 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [error]
+23:40:58.582527 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 2 errors)
+23:40:58.582538 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: retail_bronze, table name: stores_raw
+(in models/bronze/silver/silver_stores.sql:8:6)
+  --> models/bronze/silver/silver_stores.sql:8:6
+23:40:58.582546 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_stores
+23:40:58.582553 [info ]:     Failed [-------] model ANALYTICS_netflix_bronze.silver_stores (table)
+23:40:58.582562 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [skipped]
+23:40:58.582565 [info ]: Finished analyzing [  0.00s] (2 nodes, 2 skipped, 0 errors)
+23:40:58.587780 [info ]: Cached model count updated: 3 models (accurate)
+23:41:12.559927 [info ]: Started loading project
+23:41:12.561297 [info ]: Loading ~/.dbt/profiles.yml
+23:41:12.571560 [info ]: Started parsing
+23:41:12.594437 [info ]: Finished loading project [  0.03s]
+23:41:12.601078 [error]: dbt1005: Source 'retail_bronze.products_raw' not found in project. Searched for 'products_raw'
+  --> models/bronze/silver/silver_products.sql:8:6
+23:41:12.601107 [error]: dbt1005: Source 'retail_bronze.sales_raw' not found in project. Searched for 'sales_raw'
+  --> models/bronze/silver/silver_sales.sql:19:10
+23:41:12.601118 [error]: dbt1005: Source 'retail_bronze.stores_raw' not found in project. Searched for 'stores_raw'
+  --> models/bronze/silver/silver_stores.sql:8:6
+23:41:12.602520 [info ]: Cached model count updated: 3 models (estimate)
+23:41:12.602532 [info ]: Cached model count updated: 3 models (accurate)
+23:41:12.602564 [info ]: Started scheduling
+23:41:12.602628 [info ]: Finished scheduling [  0.00s]
+23:41:12.797758 [info ]: Started building task graph
+23:41:12.797823 [info ]: Finished building task graph [  0.00s]
+23:41:12.797933 [info ]: Started rendering (3 nodes)
+23:41:12.797945 [info ]: Started model ANALYTICS_netflix_bronze.silver_stores
+23:41:12.797954 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_stores
+23:41:12.797969 [info ]: Started model ANALYTICS_netflix_bronze.silver_products
+23:41:12.797974 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_products
+23:41:12.798011 [info ]: Finished parsing [  0.23s]
+23:41:12.798462 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_products [error]
+23:41:12.798488 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: retail_bronze, table name: products_raw
+(in models/bronze/silver/silver_products.sql:8:6)
+  --> models/bronze/silver/silver_products.sql:8:6
+23:41:12.799796 [info ]: Started analyzing (3 nodes)
+23:41:12.799803 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_products
+23:41:12.799823 [info ]:     Failed [-------] model ANALYTICS_netflix_bronze.silver_products (table)
+23:41:12.799839 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_products [skipped]
+23:41:12.799849 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [error]
+23:41:12.799861 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: retail_bronze, table name: stores_raw
+(in models/bronze/silver/silver_stores.sql:8:6)
+  --> models/bronze/silver/silver_stores.sql:8:6
+23:41:12.799877 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_stores
+23:41:12.799885 [info ]:     Failed [  0.00s] model ANALYTICS_netflix_bronze.silver_stores (table)
+23:41:12.799894 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [skipped]
+23:41:12.799905 [info ]: Started model ANALYTICS_netflix_bronze.silver_sales
+23:41:12.799910 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_sales
+23:41:12.799919 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_sales [skipped]
+23:41:12.799923 [info ]: Finished rendering [  0.00s] (3 nodes, 1 skipped, 2 errors)
+23:41:12.799929 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_sales
+23:41:12.799936 [info ]:    Skipped [-------] model ANALYTICS_netflix_bronze.silver_sales (incremental)
+23:41:12.799946 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_sales [skipped]
+23:41:12.799949 [info ]: Finished analyzing [  0.00s] (3 nodes, 3 skipped, 0 errors)
+23:41:12.800008 [debug]: Incremental compilation - 3 nodes selected: {"model.netflix.silver_products", "model.netflix.silver_sales", "model.netflix.silver_stores"}
+23:41:12.803496 [info ]: Cached model count updated: 3 models (accurate)
+23:43:36.835938 [info ]: Started loading project
+23:43:36.836725 [info ]: Loading ~/.dbt/profiles.yml
+23:43:36.845396 [info ]: Started parsing
+23:43:36.865663 [info ]: Finished loading project [  0.03s]
+23:43:36.871475 [error]: dbt1005: Source 'retail_bronze.products_raw' not found in project. Searched for 'products_raw'
+  --> models/bronze/silver/silver_products.sql:8:6
+23:43:36.871504 [error]: dbt1005: Source 'retail_bronze.sales_raw' not found in project. Searched for 'sales_raw'
+  --> models/bronze/silver/silver_sales.sql:19:10
+23:43:36.871517 [error]: dbt1005: Source 'retail_bronze.stores_raw' not found in project. Searched for 'stores_raw'
+  --> models/bronze/silver/silver_stores.sql:8:6
+23:43:36.872728 [info ]: Cached model count updated: 3 models (estimate)
+23:43:36.872738 [info ]: Cached model count updated: 3 models (accurate)
+23:43:36.872774 [info ]: Started scheduling
+23:43:36.872851 [info ]: Finished scheduling [  0.00s]
+23:43:36.872868 [warn ]: dbt1000: The selection criterion '+fqn:source.netflix.retail_bronze.titles_raw+ +fqn:source.netflix.retail_bronze.ratings_raw+' does not match any enabled nodes
+23:43:36.872876 [warn ]: dbt1000: Nothing to do. Try checking your model configs and model specification args
+23:43:37.022680 [info ]: Started building task graph
+23:43:37.022736 [info ]: Finished building task graph [  0.00s]
+23:43:37.022864 [debug]: Incremental compilation - 0 nodes selected: {}
+23:43:37.027173 [info ]: Cached model count updated: 3 models (accurate)
+23:43:37.027252 [info ]: Finished parsing [  0.18s]
+23:45:04.022904 [info ]: Started loading project
+23:45:04.024940 [info ]: Loading ~/.dbt/profiles.yml
+23:45:04.033866 [info ]: Started parsing
+23:45:04.056881 [info ]: Finished loading project [  0.03s]
+23:45:04.063249 [error]: dbt1005: Source 'retail_bronze.products_raw' not found in project. Searched for 'products_raw'
+  --> models/bronze/silver/silver_products.sql:8:6
+23:45:04.063279 [error]: dbt1005: Source 'retail_bronze.sales_raw' not found in project. Searched for 'sales_raw'
+  --> models/bronze/silver/silver_sales.sql:19:10
+23:45:04.064724 [info ]: Cached model count updated: 3 models (estimate)
+23:45:04.064734 [info ]: Cached model count updated: 3 models (accurate)
+23:45:04.064769 [info ]: Started scheduling
+23:45:04.064867 [info ]: Finished scheduling [  0.00s]
+23:45:04.069271 [info ]: Finished parsing [  0.04s]
+23:45:08.085727 [debug]: Query executed on node unknown:
+describe table "RETAIL_DB"."ANALYTICS_NETFLIX_BRONZE"."SILVER_PRODUCTS"
+23:45:08.485352 [debug]: Query executed on node unknown:
+describe table "RETAIL_DB"."RETAIL_BRONZE"."STORES_RAW"
+23:45:09.379233 [warn ]: dbt1014: Failed to download model schema for 'model.netflix.silver_products'. Setting 'static_analysis' to off. Skipping analysis for 'model.netflix.silver_sales': [Snowflake] 002003 (02000): SQL compilation error:
+Schema 'RETAIL_DB.ANALYTICS_NETFLIX_BRONZE' does not exist or not authorized.
+23:45:09.551757 [info ]: Started building task graph
+23:45:09.551843 [info ]: Finished building task graph [  0.00s]
+23:45:09.551973 [info ]: Started rendering (2 nodes)
+23:45:09.551991 [info ]: Started model ANALYTICS_netflix_bronze.silver_sales
+23:45:09.552001 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_sales
+23:45:09.552019 [info ]: Started model ANALYTICS_netflix_bronze.silver_stores
+23:45:09.552025 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_stores
+23:45:09.552515 [info ]:     Failed [-------] model ANALYTICS_netflix_bronze.silver_sales (incremental)
+23:45:09.552535 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_sales [error]
+23:45:09.552557 [error]: dbt1501: Failed to render SQL not a key type: Source not found for source name: retail_bronze, table name: sales_raw
+(in models/bronze/silver/silver_sales.sql:19:10)
+  --> models/bronze/silver/silver_sales.sql:19:10
+23:45:09.556186 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [success]
+23:45:09.556202 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 1 errors)
+23:45:09.556219 [info ]: Started analyzing (1 nodes)
+23:45:09.556225 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_stores
+23:45:09.627723 [info ]:  Succeeded [  0.07s] model ANALYTICS_netflix_bronze.silver_stores (table)
+23:45:09.627762 [debug]: Finished analyzing [  0.07s] model ANALYTICS_netflix_bronze.silver_stores [success]
+23:45:09.627767 [info ]: Finished analyzing [  0.07s] (1 nodes, 0 skipped, 0 errors)
+23:45:09.627828 [debug]: Incremental compilation - 2 nodes selected: {"model.netflix.silver_sales", "model.netflix.silver_stores"}
+23:45:09.633445 [info ]: Cached model count updated: 3 models (accurate)
+23:45:59.973712 [info ]: Started loading project
+23:45:59.974879 [info ]: Loading ~/.dbt/profiles.yml
+23:45:59.983805 [info ]: Started parsing
+23:46:00.009603 [info ]: Finished loading project [  0.04s]
+23:46:00.017210 [info ]: Finished parsing [  0.03s]
+23:46:00.018569 [info ]: Cached model count updated: 3 models (estimate)
+23:46:00.018584 [info ]: Cached model count updated: 3 models (accurate)
+23:46:00.018619 [info ]: Started scheduling
+23:46:00.018722 [info ]: Finished scheduling [  0.00s]
+23:46:00.597066 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."ANALYTICS_NETFLIX_BRONZE" LIMIT 10000
+23:46:01.019247 [warn ]: dbt1014: Failed to download model schema for 'model.netflix.silver_products'. Setting 'static_analysis' to off. Skipping analysis for 'model.netflix.silver_sales': [Snowflake] 002003 (02000): SQL compilation error:
+Schema 'RETAIL_DB.ANALYTICS_NETFLIX_BRONZE' does not exist or not authorized.
+23:46:01.338865 [debug]: Query executed on node unknown:
+describe table "RETAIL_DB"."RETAIL_BRONZE"."PRODUCTS_RAW"
+23:46:01.417452 [debug]: Query executed on node unknown:
+describe table "RETAIL_DB"."RETAIL_BRONZE"."SALES_RAW"
+23:46:01.872058 [info ]: Started building task graph
+23:46:01.872132 [info ]: Finished building task graph [  0.00s]
+23:46:01.872225 [info ]: Started rendering (3 nodes)
+23:46:01.872239 [info ]: Started model ANALYTICS_netflix_bronze.silver_sales
+23:46:01.872246 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_sales
+23:46:01.872265 [info ]: Started model ANALYTICS_netflix_bronze.silver_stores
+23:46:01.872271 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_stores
+23:46:01.872279 [info ]: Started model ANALYTICS_netflix_bronze.silver_products
+23:46:01.872283 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_products
+23:46:01.873577 [info ]:  Succeeded [  0.00s] model ANALYTICS_netflix_bronze.silver_products (table)
+23:46:01.873600 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_products [success]
+23:46:01.874411 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [success]
+23:46:01.874423 [info ]: Started analyzing (1 nodes)
+23:46:01.874427 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_stores
+23:46:01.875702 [info ]:  Succeeded [  0.00s] model ANALYTICS_netflix_bronze.silver_stores (table)
+23:46:01.875713 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [success]
+23:46:01.875717 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+23:46:01.881154 [info ]:  Succeeded [  0.01s] model ANALYTICS_netflix_bronze.silver_sales (incremental)
+23:46:01.881168 [debug]: Finished rendering [  0.01s] model ANALYTICS_netflix_bronze.silver_sales [success]
+23:46:01.881172 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+23:46:01.881226 [debug]: Incremental compilation - 3 nodes selected: {"model.netflix.silver_products", "model.netflix.silver_sales", "model.netflix.silver_stores"}
+23:46:01.886111 [info ]: Cached model count updated: 3 models (accurate)
+23:53:12.428221 [info ]: Started loading project
+23:53:12.450666 [info ]: Loading ~/.dbt/profiles.yml
+23:53:12.492511 [info ]: Finished loading project [  0.06s]
+23:53:12.493377 [info ]: Cached model count updated: 3 models (accurate)
+23:53:20.886964 [info ]: Started loading project
+23:53:20.888173 [info ]: Loading ~/.dbt/profiles.yml
+23:53:20.893364 [info ]: Finished loading project [  0.01s]
+23:53:20.893449 [info ]: Cached model count updated: 3 models (accurate)
+23:54:04.564741 [info ]: Started loading project
+23:54:04.566899 [info ]: Loading ~/.dbt/profiles.yml
+23:54:04.572986 [info ]: Finished loading project [  0.01s]
+23:54:04.573441 [info ]: Cached model count updated: 3 models (accurate)
+23:54:16.465977 [info ]: Started loading project
+23:54:16.467206 [info ]: Loading ~/.dbt/profiles.yml
+23:54:16.474561 [info ]: Started loading project
+23:54:16.475046 [info ]: Loading ~/.dbt/profiles.yml
+23:54:16.475084 [info ]: Finished loading project [  0.01s]
+23:54:16.741600 [info ]: Started parsing
+23:54:16.796977 [info ]: Finished loading project [  0.32s]
+23:54:16.838597 [info ]: Finished parsing [  0.10s]
+23:54:16.840047 [info ]: Cached model count updated: 3 models (estimate)
+23:54:16.840058 [info ]: Cached model count updated: 3 models (accurate)
+23:54:16.841330 [info ]: Started scheduling
+23:54:16.843402 [info ]: Finished scheduling [  0.00s]
+23:54:17.532454 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."ANALYTICS_NETFLIX_BRONZE" LIMIT 10000
+23:54:18.413559 [debug]: Query executed on node unknown:
+describe table "RETAIL_DB"."RETAIL_BRONZE"."PRODUCTS_RAW"
+23:54:18.500679 [debug]: Query executed on node unknown:
+describe table "RETAIL_DB"."RETAIL_BRONZE"."SALES_RAW"
+23:54:18.569478 [debug]: Query executed on node unknown:
+describe table "RETAIL_DB"."RETAIL_BRONZE"."STORES_RAW"
+23:54:18.813844 [info ]: Started building task graph
+23:54:18.817118 [info ]: Finished building task graph [  0.00s]
+23:54:18.821170 [info ]: Started rendering (3 nodes)
+23:54:18.821557 [info ]: Started model ANALYTICS_netflix_bronze.silver_stores
+23:54:18.822072 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_stores
+23:54:18.822245 [info ]: Started model ANALYTICS_netflix_silver.silver_products
+23:54:18.822253 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_products
+23:54:18.827515 [debug]: Finished rendering [  0.01s] model ANALYTICS_netflix_bronze.silver_stores [success]
+23:54:18.827542 [info ]: Started analyzing (3 nodes)
+23:54:18.827547 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_stores
+23:54:18.827558 [debug]: Finished rendering [  0.01s] model ANALYTICS_netflix_silver.silver_products [success]
+23:54:18.827565 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_products
+23:54:18.858139 [info ]:  Succeeded [  0.04s] model ANALYTICS_netflix_silver.silver_products (table)
+23:54:18.858317 [debug]: Finished analyzing [  0.03s] model ANALYTICS_netflix_silver.silver_products [success]
+23:54:18.858497 [info ]:  Succeeded [  0.04s] model ANALYTICS_netflix_bronze.silver_stores (table)
+23:54:18.858508 [debug]: Finished analyzing [  0.03s] model ANALYTICS_netflix_bronze.silver_stores [success]
+23:54:18.858524 [info ]: Started model ANALYTICS_netflix_bronze.silver_sales
+23:54:18.858532 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_sales
+23:54:18.866271 [debug]: Finished rendering [  0.01s] model ANALYTICS_netflix_bronze.silver_sales [success]
+23:54:18.866284 [info ]: Finished rendering [  0.05s] (3 nodes, 0 skipped, 0 errors)
+23:54:18.866294 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_sales
+23:54:18.912564 [info ]:  Succeeded [  0.05s] model ANALYTICS_netflix_bronze.silver_sales (incremental)
+23:54:18.912590 [debug]: Finished analyzing [  0.05s] model ANALYTICS_netflix_bronze.silver_sales [success]
+23:54:18.912595 [info ]: Finished analyzing [  0.09s] (3 nodes, 0 skipped, 0 errors)
+23:54:18.923601 [info ]: Cached model count updated: 3 models (accurate)
+23:54:22.825798 [info ]: Started loading project
+23:54:22.826312 [info ]: Loading ~/.dbt/profiles.yml
+23:54:22.829545 [info ]: Started loading project
+23:54:22.829794 [info ]: Loading ~/.dbt/profiles.yml
+23:54:22.829808 [info ]: Finished loading project [  0.00s]
+23:54:23.036441 [info ]: Started parsing
+23:54:23.071233 [info ]: Finished loading project [  0.24s]
+23:54:23.076679 [info ]: Finished parsing [  0.04s]
+23:54:23.076926 [info ]: Cached model count updated: 3 models (estimate)
+23:54:23.076935 [info ]: Cached model count updated: 3 models (accurate)
+23:54:23.076950 [info ]: Started scheduling
+23:54:23.076994 [info ]: Finished scheduling [  0.00s]
+23:54:23.358419 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."ANALYTICS_NETFLIX_SILVER" LIMIT 10000
+23:54:23.659697 [info ]: Started building task graph
+23:54:23.659763 [info ]: Finished building task graph [  0.00s]
+23:54:23.659846 [info ]: Started rendering (3 nodes)
+23:54:23.659857 [info ]: Started model ANALYTICS_netflix_bronze.silver_stores
+23:54:23.659864 [debug]: Started rendering model ANALYTICS_netflix_bronze.silver_stores
+23:54:23.659875 [info ]: Started model ANALYTICS_netflix_silver.silver_products
+23:54:23.659880 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_products
+23:54:23.661019 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [success]
+23:54:23.661037 [info ]: Started analyzing (3 nodes)
+23:54:23.661041 [debug]: Started analyzing model ANALYTICS_netflix_bronze.silver_stores
+23:54:23.661049 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_silver.silver_products [success]
+23:54:23.661056 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_products
+23:54:23.663725 [info ]:  Succeeded [  0.00s] model ANALYTICS_netflix_bronze.silver_stores (table)
+23:54:23.663740 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_bronze.silver_stores [success]
+23:54:23.663748 [info ]:  Succeeded [  0.00s] model ANALYTICS_netflix_silver.silver_products (table)
+23:54:23.663754 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_silver.silver_products [success]
+23:54:23.663764 [info ]: Started model ANALYTICS_netflix_silver.silver_sales
+23:54:23.663770 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_sales
+23:54:23.664592 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_sales
+23:54:23.664593 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_silver.silver_sales [success]
+23:54:23.664600 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+23:54:23.673493 [info ]:  Succeeded [  0.01s] model ANALYTICS_netflix_silver.silver_sales (incremental)
+23:54:23.673519 [debug]: Finished analyzing [  0.01s] model ANALYTICS_netflix_silver.silver_sales [success]
+23:54:23.673525 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+23:54:23.678730 [info ]: Cached model count updated: 3 models (accurate)
+23:54:30.968446 [info ]: Started loading project
+23:54:30.969564 [info ]: Loading ~/.dbt/profiles.yml
+23:54:30.974984 [info ]: Started loading project
+23:54:30.975360 [info ]: Loading ~/.dbt/profiles.yml
+23:54:30.975395 [info ]: Finished loading project [  0.01s]
+23:54:31.201416 [info ]: Started parsing
+23:54:31.238419 [info ]: Finished loading project [  0.26s]
+23:54:31.243795 [info ]: Finished parsing [  0.04s]
+23:54:31.244163 [info ]: Cached model count updated: 3 models (estimate)
+23:54:31.244173 [info ]: Cached model count updated: 3 models (accurate)
+23:54:31.244197 [info ]: Started scheduling
+23:54:31.244260 [info ]: Finished scheduling [  0.00s]
+23:54:31.668823 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."ANALYTICS_NETFLIX_SILVER" LIMIT 10000
+23:54:32.100494 [info ]: Started building task graph
+23:54:32.100643 [info ]: Finished building task graph [  0.00s]
+23:54:32.100825 [info ]: Started rendering (3 nodes)
+23:54:32.100844 [info ]: Started model ANALYTICS_netflix_silver.silver_stores
+23:54:32.100859 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_stores
+23:54:32.100872 [info ]: Started model ANALYTICS_netflix_silver.silver_products
+23:54:32.100877 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_products
+23:54:32.101759 [info ]: Started analyzing (3 nodes)
+23:54:32.101766 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_stores
+23:54:32.101765 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_silver.silver_stores [success]
+23:54:32.101779 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_silver.silver_products [success]
+23:54:32.101787 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_products
+23:54:32.103418 [info ]:  Succeeded [  0.00s] model ANALYTICS_netflix_silver.silver_products (table)
+23:54:32.103440 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_silver.silver_products [success]
+23:54:32.103450 [info ]:  Succeeded [  0.00s] model ANALYTICS_netflix_silver.silver_stores (table)
+23:54:32.103458 [debug]: Finished analyzing [  0.00s] model ANALYTICS_netflix_silver.silver_stores [success]
+23:54:32.103467 [info ]: Started model ANALYTICS_netflix_silver.silver_sales
+23:54:32.103475 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_sales
+23:54:32.104356 [debug]: Finished rendering [  0.00s] model ANALYTICS_netflix_silver.silver_sales [success]
+23:54:32.104365 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+23:54:32.104372 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_sales
+23:54:32.114956 [info ]:  Succeeded [  0.01s] model ANALYTICS_netflix_silver.silver_sales (incremental)
+23:54:32.114973 [debug]: Finished analyzing [  0.01s] model ANALYTICS_netflix_silver.silver_sales [success]
+23:54:32.114978 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+23:54:32.121522 [info ]: Cached model count updated: 3 models (accurate)
+23:54:35.714441 [info ]: Started loading project
+23:54:35.715388 [info ]: Loading ~/.dbt/profiles.yml
+23:54:35.720702 [info ]: Finished loading project [  0.01s]
+23:54:35.720793 [info ]: Cached model count updated: 3 models (accurate)
+00:13:21.002711 [info ]: Started loading project
+00:13:21.008182 [info ]: Finished loading project [  0.01s]
+00:17:52.172031 [info ]: Started loading project
+00:17:52.196585 [info ]: Loading ~/.dbt/profiles.yml
+00:17:52.563707 [info ]: Started parsing
+00:17:52.616492 [info ]: Finished loading project [  0.44s]
+00:17:52.651706 [info ]: Finished parsing [  0.09s]
+00:17:52.653741 [info ]: Cached model count updated: 3 models (estimate)
+00:17:52.653941 [info ]: Cached model count updated: 3 models (accurate)
+00:17:52.655292 [info ]: Started scheduling
+00:17:52.658718 [info ]: Finished scheduling [  0.00s]
+00:17:52.967396 [info ]: Loading ~/.dbt/profiles.yml
+00:17:53.307551 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."ANALYTICS_NETFLIX_SILVER" LIMIT 10000
+00:17:53.874572 [info ]: Started building task graph
+00:17:53.878855 [info ]: Finished building task graph [  0.00s]
+00:17:53.882795 [info ]: Started rendering (3 nodes)
+00:17:53.883981 [info ]: Started model ANALYTICS_netflix_silver.silver_stores
+00:17:53.884256 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_stores
+00:17:53.884413 [info ]: Started model ANALYTICS_netflix_silver.silver_products
+00:17:53.884419 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_products
+00:17:53.891352 [debug]: Finished rendering [  0.01s] model ANALYTICS_netflix_silver.silver_products [success]
+00:17:53.891399 [info ]: Started analyzing (3 nodes)
+00:17:53.891407 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_products
+00:17:53.891418 [debug]: Finished rendering [  0.01s] model ANALYTICS_netflix_silver.silver_stores [success]
+00:17:53.891425 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_stores
+00:17:53.948305 [info ]:  Succeeded [  0.06s] model ANALYTICS_netflix_silver.silver_products (table)
+00:17:53.948609 [debug]: Finished analyzing [  0.06s] model ANALYTICS_netflix_silver.silver_products [success]
+00:17:53.948770 [info ]:  Succeeded [  0.06s] model ANALYTICS_netflix_silver.silver_stores (table)
+00:17:53.948780 [debug]: Finished analyzing [  0.06s] model ANALYTICS_netflix_silver.silver_stores [success]
+00:17:53.948799 [info ]: Started model ANALYTICS_netflix_silver.silver_sales
+00:17:53.948809 [debug]: Started rendering model ANALYTICS_netflix_silver.silver_sales
+00:17:53.956495 [debug]: Finished rendering [  0.01s] model ANALYTICS_netflix_silver.silver_sales [success]
+00:17:53.956508 [info ]: Finished rendering [  0.07s] (3 nodes, 0 skipped, 0 errors)
+00:17:53.956517 [debug]: Started analyzing model ANALYTICS_netflix_silver.silver_sales
+00:17:53.987358 [info ]:  Succeeded [  0.04s] model ANALYTICS_netflix_silver.silver_sales (incremental)
+00:17:53.987386 [debug]: Finished analyzing [  0.03s] model ANALYTICS_netflix_silver.silver_sales [success]
+00:17:53.987391 [info ]: Finished analyzing [  0.10s] (3 nodes, 0 skipped, 0 errors)
+00:17:54.003083 [info ]: Cached model count updated: 3 models (accurate)
+00:22:42.829011 [info ]: Started loading project
+00:22:42.857511 [info ]: Loading ~/.dbt/profiles.yml
+00:22:42.900252 [info ]: Started loading project
+00:22:42.900662 [info ]: Loading ~/.dbt/profiles.yml
+00:22:42.901008 [info ]: Finished loading project [  0.07s]
+00:22:43.173523 [info ]: Started parsing
+00:22:43.219423 [info ]: Finished loading project [  0.32s]
+00:22:43.253212 [info ]: Finished parsing [  0.08s]
+00:22:43.254494 [info ]: Cached model count updated: 3 models (estimate)
+00:22:43.254659 [info ]: Cached model count updated: 3 models (accurate)
+00:22:43.255715 [info ]: Started scheduling
+00:22:43.257784 [info ]: Finished scheduling [  0.00s]
+00:22:43.455705 [info ]: Loading ~/.dbt/profiles.yml
+00:22:44.251779 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."RETAIL_SILVER_RETAIL_SILVER" LIMIT 10000
+00:22:45.174423 [info ]: Started building task graph
+00:22:45.177912 [info ]: Finished building task graph [  0.00s]
+00:22:45.182327 [info ]: Started rendering (3 nodes)
+00:22:45.183109 [info ]: Started model retail_silver_retail_silver.silver_stores
+00:22:45.183623 [debug]: Started rendering model retail_silver_retail_silver.silver_stores
+00:22:45.183833 [info ]: Started model retail_silver_retail_silver.silver_products
+00:22:45.183840 [debug]: Started rendering model retail_silver_retail_silver.silver_products
+00:22:45.191129 [debug]: Finished rendering [  0.01s] model retail_silver_retail_silver.silver_products [success]
+00:22:45.191182 [info ]: Started analyzing (3 nodes)
+00:22:45.191189 [debug]: Started analyzing model retail_silver_retail_silver.silver_products
+00:22:45.191200 [debug]: Finished rendering [  0.01s] model retail_silver_retail_silver.silver_stores [success]
+00:22:45.191208 [debug]: Started analyzing model retail_silver_retail_silver.silver_stores
+00:22:45.226845 [info ]:  Succeeded [  0.04s] model retail_silver_retail_silver.silver_products (table)
+00:22:45.227037 [debug]: Finished analyzing [  0.04s] model retail_silver_retail_silver.silver_products [success]
+00:22:45.227252 [info ]:  Succeeded [  0.04s] model retail_silver_retail_silver.silver_stores (table)
+00:22:45.227263 [debug]: Finished analyzing [  0.04s] model retail_silver_retail_silver.silver_stores [success]
+00:22:45.227277 [info ]: Started model retail_silver_retail_silver.silver_sales
+00:22:45.227286 [debug]: Started rendering model retail_silver_retail_silver.silver_sales
+00:22:45.233501 [debug]: Finished rendering [  0.01s] model retail_silver_retail_silver.silver_sales [success]
+00:22:45.233514 [info ]: Finished rendering [  0.05s] (3 nodes, 0 skipped, 0 errors)
+00:22:45.233524 [debug]: Started analyzing model retail_silver_retail_silver.silver_sales
+00:22:45.255026 [info ]:  Succeeded [  0.03s] model retail_silver_retail_silver.silver_sales (incremental)
+00:22:45.255050 [debug]: Finished analyzing [  0.02s] model retail_silver_retail_silver.silver_sales [success]
+00:22:45.255056 [info ]: Finished analyzing [  0.06s] (3 nodes, 0 skipped, 0 errors)
+00:22:45.265151 [info ]: Cached model count updated: 3 models (accurate)
+00:24:23.766515 [info ]: Started loading project
+00:24:23.767810 [info ]: Loading ~/.dbt/profiles.yml
+00:24:23.777620 [info ]: Started loading project
+00:24:23.778082 [info ]: Loading ~/.dbt/profiles.yml
+00:24:23.778113 [info ]: Finished loading project [  0.01s]
+00:24:24.001097 [info ]: Started parsing
+00:24:24.036411 [info ]: Finished loading project [  0.26s]
+00:24:24.048087 [info ]: Finished parsing [  0.05s]
+00:24:24.048592 [info ]: Cached model count updated: 3 models (estimate)
+00:24:24.048618 [info ]: Cached model count updated: 3 models (accurate)
+00:24:24.048670 [info ]: Started scheduling
+00:24:24.048738 [info ]: Finished scheduling [  0.00s]
+00:24:24.302236 [info ]: Loading ~/.dbt/profiles.yml
+00:24:24.572762 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."RETAIL_SILVER_RETAIL_SILVER" LIMIT 10000
+00:24:25.103904 [info ]: Started building task graph
+00:24:25.104014 [info ]: Finished building task graph [  0.00s]
+00:24:25.104211 [info ]: Started rendering (3 nodes)
+00:24:25.104230 [info ]: Started model retail_silver_retail_silver.silver_stores
+00:24:25.104240 [debug]: Started rendering model retail_silver_retail_silver.silver_stores
+00:24:25.104254 [info ]: Started model retail_silver_retail_silver.silver_products
+00:24:25.104259 [debug]: Started rendering model retail_silver_retail_silver.silver_products
+00:24:25.105487 [debug]: Finished rendering [  0.00s] model retail_silver_retail_silver.silver_products [success]
+00:24:25.105517 [info ]: Started analyzing (3 nodes)
+00:24:25.105523 [debug]: Started analyzing model retail_silver_retail_silver.silver_products
+00:24:25.105576 [debug]: Started analyzing model retail_silver_retail_silver.silver_stores
+00:24:25.105621 [debug]: Finished rendering [  0.00s] model retail_silver_retail_silver.silver_stores [success]
+00:24:25.108271 [info ]:  Succeeded [  0.00s] model retail_silver_retail_silver.silver_products (table)
+00:24:25.108304 [debug]: Finished analyzing [  0.00s] model retail_silver_retail_silver.silver_products [success]
+00:24:25.108318 [info ]:  Succeeded [  0.00s] model retail_silver_retail_silver.silver_stores (table)
+00:24:25.108328 [debug]: Finished analyzing [  0.00s] model retail_silver_retail_silver.silver_stores [success]
+00:24:25.108348 [info ]: Started model retail_silver_retail_silver.silver_sales
+00:24:25.108358 [debug]: Started rendering model retail_silver_retail_silver.silver_sales
+00:24:25.109551 [debug]: Finished rendering [  0.00s] model retail_silver_retail_silver.silver_sales [success]
+00:24:25.109563 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+00:24:25.109573 [debug]: Started analyzing model retail_silver_retail_silver.silver_sales
+00:24:25.118799 [info ]:  Succeeded [  0.01s] model retail_silver_retail_silver.silver_sales (incremental)
+00:24:25.118826 [debug]: Finished analyzing [  0.01s] model retail_silver_retail_silver.silver_sales [success]
+00:24:25.118832 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+00:24:25.125436 [info ]: Cached model count updated: 3 models (accurate)
+00:26:43.642368 [info ]: Started loading project
+00:26:43.643197 [info ]: Loading ~/.dbt/profiles.yml
+00:26:43.646830 [info ]: Started loading project
+00:26:43.647089 [info ]: Loading ~/.dbt/profiles.yml
+00:26:43.647107 [info ]: Finished loading project [  0.00s]
+00:26:43.879092 [info ]: Started parsing
+00:26:43.913042 [info ]: Finished loading project [  0.27s]
+00:26:43.921065 [info ]: Finished parsing [  0.04s]
+00:26:43.921384 [info ]: Cached model count updated: 3 models (estimate)
+00:26:43.921393 [info ]: Cached model count updated: 3 models (accurate)
+00:26:43.921420 [info ]: Started scheduling
+00:26:43.921486 [info ]: Finished scheduling [  0.00s]
+00:26:44.193972 [info ]: Loading ~/.dbt/profiles.yml
+00:26:44.379926 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."RETAIL_SILVER_RETAIL_SILVER" LIMIT 10000
+00:26:44.810455 [info ]: Started building task graph
+00:26:44.810610 [info ]: Finished building task graph [  0.00s]
+00:26:44.810782 [info ]: Started rendering (3 nodes)
+00:26:44.810797 [info ]: Started model retail_silver_retail_silver.silver_stores
+00:26:44.810806 [debug]: Started rendering model retail_silver_retail_silver.silver_stores
+00:26:44.810818 [info ]: Started model retail_silver_retail_silver.silver_products
+00:26:44.810823 [debug]: Started rendering model retail_silver_retail_silver.silver_products
+00:26:44.812537 [info ]: Started analyzing (3 nodes)
+00:26:44.812546 [debug]: Started analyzing model retail_silver_retail_silver.silver_products
+00:26:44.812558 [debug]: Started analyzing model retail_silver_retail_silver.silver_stores
+00:26:44.812559 [debug]: Finished rendering [  0.00s] model retail_silver_retail_silver.silver_products [success]
+00:26:44.812571 [debug]: Finished rendering [  0.00s] model retail_silver_retail_silver.silver_stores [success]
+00:26:44.814643 [info ]:  Succeeded [  0.00s] model retail_silver_retail_silver.silver_products (table)
+00:26:44.814662 [debug]: Finished analyzing [  0.00s] model retail_silver_retail_silver.silver_products [success]
+00:26:44.814715 [info ]:  Succeeded [  0.00s] model retail_silver_retail_silver.silver_stores (table)
+00:26:44.814734 [debug]: Finished analyzing [  0.00s] model retail_silver_retail_silver.silver_stores [success]
+00:26:44.814748 [info ]: Started model retail_silver_retail_silver.silver_sales
+00:26:44.814753 [debug]: Started rendering model retail_silver_retail_silver.silver_sales
+00:26:44.815791 [debug]: Finished rendering [  0.00s] model retail_silver_retail_silver.silver_sales [success]
+00:26:44.815799 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+00:26:44.815805 [debug]: Started analyzing model retail_silver_retail_silver.silver_sales
+00:26:44.830058 [info ]:  Succeeded [  0.01s] model retail_silver_retail_silver.silver_sales (incremental)
+00:26:44.830085 [debug]: Finished analyzing [  0.01s] model retail_silver_retail_silver.silver_sales [success]
+00:26:44.830091 [info ]: Finished analyzing [  0.02s] (3 nodes, 0 skipped, 0 errors)
+00:26:44.836182 [info ]: Cached model count updated: 3 models (accurate)
+00:36:13.991856 [info ]: Started loading project
+00:36:14.015922 [info ]: Loading ~/.dbt/profiles.yml
+00:36:14.062176 [info ]: Started loading project
+00:36:14.062750 [info ]: Loading ~/.dbt/profiles.yml
+00:36:14.063098 [info ]: Finished loading project [  0.07s]
+00:36:14.329933 [info ]: Started parsing
+00:36:14.375204 [info ]: Finished loading project [  0.31s]
+00:36:14.411188 [info ]: Finished parsing [  0.08s]
+00:36:14.412279 [info ]: Cached model count updated: 3 models (estimate)
+00:36:14.412300 [info ]: Cached model count updated: 3 models (accurate)
+00:36:14.413224 [info ]: Started scheduling
+00:36:14.415332 [info ]: Finished scheduling [  0.00s]
+00:36:15.031097 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+00:36:15.516743 [info ]: Started building task graph
+00:36:15.520917 [info ]: Finished building task graph [  0.00s]
+00:36:15.525542 [info ]: Started rendering (3 nodes)
+00:36:15.526602 [info ]: Started model public_retail_silver.silver_stores
+00:36:15.526868 [debug]: Started rendering model public_retail_silver.silver_stores
+00:36:15.527024 [info ]: Started model public_retail_silver.silver_products
+00:36:15.527030 [debug]: Started rendering model public_retail_silver.silver_products
+00:36:15.534835 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_products [success]
+00:36:15.534874 [info ]: Started analyzing (3 nodes)
+00:36:15.534880 [debug]: Started analyzing model public_retail_silver.silver_products
+00:36:15.534890 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_stores [success]
+00:36:15.534899 [debug]: Started analyzing model public_retail_silver.silver_stores
+00:36:15.593705 [info ]:  Succeeded [  0.07s] model public_retail_silver.silver_products (table)
+00:36:15.594070 [debug]: Finished analyzing [  0.06s] model public_retail_silver.silver_products [success]
+00:36:15.594285 [info ]:  Succeeded [  0.07s] model public_retail_silver.silver_stores (table)
+00:36:15.594297 [debug]: Finished analyzing [  0.06s] model public_retail_silver.silver_stores [success]
+00:36:15.594313 [info ]: Started model public_retail_silver.silver_sales
+00:36:15.594322 [debug]: Started rendering model public_retail_silver.silver_sales
+00:36:15.601889 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_sales [success]
+00:36:15.601911 [info ]: Finished rendering [  0.08s] (3 nodes, 0 skipped, 0 errors)
+00:36:15.601926 [debug]: Started analyzing model public_retail_silver.silver_sales
+00:36:15.974799 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+00:36:16.186867 [info ]:  Succeeded [  0.59s] model public_retail_silver.silver_sales (incremental)
+00:36:16.186913 [debug]: Finished analyzing [  0.58s] model public_retail_silver.silver_sales [success]
+00:36:16.186923 [info ]: Finished analyzing [  0.65s] (3 nodes, 0 skipped, 0 errors)
+00:36:16.201921 [info ]: Cached model count updated: 3 models (accurate)
+00:36:20.897557 [info ]: Started loading project
+00:36:20.898756 [info ]: Loading ~/.dbt/profiles.yml
+00:36:20.904354 [info ]: Started loading project
+00:36:20.904742 [info ]: Loading ~/.dbt/profiles.yml
+00:36:20.904771 [info ]: Finished loading project [  0.01s]
+00:36:21.128968 [info ]: Started parsing
+00:36:21.164181 [info ]: Finished loading project [  0.26s]
+00:36:21.179056 [info ]: Finished parsing [  0.05s]
+00:36:21.179318 [info ]: Cached model count updated: 3 models (estimate)
+00:36:21.179328 [info ]: Cached model count updated: 3 models (accurate)
+00:36:21.179361 [info ]: Started scheduling
+00:36:21.179654 [info ]: Finished scheduling [  0.00s]
+00:36:21.519880 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+00:36:22.440493 [debug]: Query executed on node unknown:
+describe table "RETAIL_DB"."RETAIL_SILVER"."PRODUCTS_SNAPSHOT"
+00:36:23.698753 [info ]: Started building task graph
+00:36:23.700048 [info ]: Finished building task graph [  0.00s]
+00:36:23.701557 [info ]: Started rendering (4 nodes)
+00:36:23.701576 [info ]: Started model public_retail_silver.silver_stores
+00:36:23.701586 [debug]: Started rendering model public_retail_silver.silver_stores
+00:36:23.701600 [info ]: Started model public_retail_silver.silver_products
+00:36:23.701605 [debug]: Started rendering model public_retail_silver.silver_products
+00:36:23.702672 [info ]: Started analyzing (4 nodes)
+00:36:23.702676 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+00:36:23.702684 [debug]: Started analyzing model public_retail_silver.silver_products
+00:36:23.702694 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+00:36:23.702702 [debug]: Started analyzing model public_retail_silver.silver_stores
+00:36:23.704667 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+00:36:23.704689 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+00:36:23.704711 [info ]: Started snapshot retail_silver.products_snapshot
+00:36:23.704717 [debug]: Started rendering snapshot retail_silver.products_snapshot
+00:36:23.705125 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+00:36:23.705135 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+00:36:23.705144 [info ]: Started model public_retail_silver.silver_sales
+00:36:23.705150 [debug]: Started rendering model public_retail_silver.silver_sales
+00:36:23.706120 [debug]: Started analyzing model public_retail_silver.silver_sales
+00:36:23.706123 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+00:36:23.710356 [debug]: Finished rendering [  0.01s] snapshot retail_silver.products_snapshot [success]
+00:36:23.710366 [info ]: Finished rendering [  0.01s] (4 nodes, 0 skipped, 0 errors)
+00:36:23.710377 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+00:36:23.712005 [info ]:  Succeeded [  0.01s] snapshot retail_silver.products_snapshot (table)
+00:36:23.712019 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:36:24.023051 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+00:36:24.208028 [info ]:  Succeeded [  0.50s] model public_retail_silver.silver_sales (incremental)
+00:36:24.208078 [debug]: Finished analyzing [  0.50s] model public_retail_silver.silver_sales [success]
+00:36:24.208089 [info ]: Finished analyzing [  0.51s] (4 nodes, 0 skipped, 0 errors)
+00:36:24.219272 [info ]: Cached model count updated: 3 models (accurate)
+00:36:51.731037 [info ]: Started loading project
+00:36:51.734893 [info ]: Loading ~/.dbt/profiles.yml
+00:36:51.741511 [info ]: Started loading project
+00:36:51.741972 [info ]: Loading ~/.dbt/profiles.yml
+00:36:51.741998 [info ]: Finished loading project [  0.01s]
+00:36:52.024633 [info ]: Started parsing
+00:36:52.205648 [info ]: Finished loading project [  0.46s]
+00:36:52.225546 [info ]: Finished parsing [  0.20s]
+00:36:52.225813 [info ]: Cached model count updated: 4 models (estimate)
+00:36:52.225821 [info ]: Cached model count updated: 4 models (accurate)
+00:36:52.225846 [info ]: Started scheduling
+00:36:52.225902 [info ]: Finished scheduling [  0.00s]
+00:36:52.759054 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+00:36:53.293724 [info ]: Started building task graph
+00:36:53.293842 [info ]: Finished building task graph [  0.00s]
+00:36:53.293958 [info ]: Started rendering (4 nodes)
+00:36:53.293972 [info ]: Started model public_retail_silver.silver_stores
+00:36:53.293979 [debug]: Started rendering model public_retail_silver.silver_stores
+00:36:53.293992 [info ]: Started model public_retail_silver.silver_products
+00:36:53.293997 [debug]: Started rendering model public_retail_silver.silver_products
+00:36:53.295109 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+00:36:53.295128 [info ]: Started analyzing (4 nodes)
+00:36:53.295132 [debug]: Started analyzing model public_retail_silver.silver_stores
+00:36:53.295142 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+00:36:53.295178 [debug]: Started analyzing model public_retail_silver.silver_products
+00:36:53.298493 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+00:36:53.298516 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+00:36:53.298529 [info ]: Started snapshot retail_silver.products_snapshot
+00:36:53.298536 [debug]: Started rendering snapshot retail_silver.products_snapshot
+00:36:53.298546 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+00:36:53.298554 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+00:36:53.298562 [info ]: Started model public_retail_silver.silver_sales
+00:36:53.298566 [debug]: Started rendering model public_retail_silver.silver_sales
+00:36:53.299471 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:36:53.299514 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+00:36:53.299602 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+00:36:53.299609 [info ]: Finished rendering [  0.01s] (4 nodes, 0 skipped, 0 errors)
+00:36:53.299617 [debug]: Started analyzing model public_retail_silver.silver_sales
+00:36:53.300629 [info ]:  Succeeded [  0.00s] snapshot retail_silver.products_snapshot (table)
+00:36:53.300649 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:36:53.618454 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+00:36:53.777873 [info ]:  Succeeded [  0.48s] model public_retail_silver.silver_sales (incremental)
+00:36:53.777918 [debug]: Finished analyzing [  0.48s] model public_retail_silver.silver_sales [success]
+00:36:53.777928 [info ]: Finished analyzing [  0.48s] (4 nodes, 0 skipped, 0 errors)
+00:36:53.788342 [info ]: Cached model count updated: 4 models (accurate)
+00:36:56.897236 [info ]: Started loading project
+00:36:56.900665 [info ]: Loading ~/.dbt/profiles.yml
+00:36:56.915312 [info ]: Started parsing
+00:36:56.936710 [info ]: Finished loading project [  0.04s]
+00:36:56.941784 [info ]: Finished parsing [  0.03s]
+00:36:56.943004 [info ]: Cached model count updated: 4 models (estimate)
+00:36:56.943015 [info ]: Cached model count updated: 4 models (accurate)
+00:36:56.943043 [info ]: Started scheduling
+00:36:56.944098 [info ]: Finished scheduling [  0.00s]
+00:36:57.070332 [info ]: Started building task graph
+00:36:57.071856 [info ]: Finished building task graph [  0.00s]
+00:36:57.071999 [info ]: Started rendering (1 nodes)
+00:36:57.072013 [info ]: Started model public_retail_gold.revenue_by_store
+00:36:57.072023 [debug]: Started rendering model public_retail_gold.revenue_by_store
+00:36:57.073361 [info ]: Started analyzing (1 nodes)
+00:36:57.073365 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+00:36:57.073374 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+00:36:57.073372 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+00:36:57.082700 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+00:36:57.082735 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+00:36:57.082744 [info ]: Finished analyzing [  0.01s] (1 nodes, 0 skipped, 0 errors)
+00:36:57.083099 [debug]: Incremental compilation - 1 nodes selected: {"model.netflix.revenue_by_store"}
+00:36:57.087467 [info ]: Cached model count updated: 4 models (accurate)
+00:37:29.294528 [info ]: Started loading project
+00:37:29.295711 [info ]: Loading ~/.dbt/profiles.yml
+00:37:29.299698 [info ]: Started loading project
+00:37:29.299976 [info ]: Loading ~/.dbt/profiles.yml
+00:37:29.300002 [info ]: Finished loading project [  0.01s]
+00:37:29.502678 [info ]: Started parsing
+00:37:29.538583 [info ]: Finished loading project [  0.24s]
+00:37:29.546738 [info ]: Finished parsing [  0.04s]
+00:37:29.547042 [info ]: Cached model count updated: 4 models (estimate)
+00:37:29.547051 [info ]: Cached model count updated: 4 models (accurate)
+00:37:29.547078 [info ]: Started scheduling
+00:37:29.547148 [info ]: Finished scheduling [  0.00s]
+00:37:29.991623 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+00:37:30.447305 [info ]: Started building task graph
+00:37:30.447482 [info ]: Finished building task graph [  0.00s]
+00:37:30.447707 [info ]: Started rendering (5 nodes)
+00:37:30.447736 [info ]: Started model public_retail_silver.silver_stores
+00:37:30.447752 [debug]: Started rendering model public_retail_silver.silver_stores
+00:37:30.447768 [info ]: Started model public_retail_silver.silver_products
+00:37:30.447773 [debug]: Started rendering model public_retail_silver.silver_products
+00:37:30.450126 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+00:37:30.450172 [info ]: Started analyzing (5 nodes)
+00:37:30.450181 [debug]: Started analyzing model public_retail_silver.silver_stores
+00:37:30.450193 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+00:37:30.450204 [debug]: Started analyzing model public_retail_silver.silver_products
+00:37:30.452360 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+00:37:30.452381 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+00:37:30.452392 [info ]: Started snapshot retail_silver.products_snapshot
+00:37:30.452399 [debug]: Started rendering snapshot retail_silver.products_snapshot
+00:37:30.453011 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:37:30.453012 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+00:37:30.453107 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+00:37:30.453120 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+00:37:30.453136 [info ]: Started model public_retail_silver.silver_sales
+00:37:30.453143 [debug]: Started rendering model public_retail_silver.silver_sales
+00:37:30.453822 [info ]:  Succeeded [-------] snapshot retail_silver.products_snapshot (table)
+00:37:30.453833 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:37:30.454117 [debug]: Started analyzing model public_retail_silver.silver_sales
+00:37:30.454163 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+00:37:30.774946 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+00:37:30.936609 [info ]:  Succeeded [  0.48s] model public_retail_silver.silver_sales (incremental)
+00:37:30.936715 [debug]: Finished analyzing [  0.48s] model public_retail_silver.silver_sales [success]
+00:37:30.936772 [info ]: Started model public_retail_gold.revenue_by_store
+00:37:30.936806 [debug]: Started rendering model public_retail_gold.revenue_by_store
+00:37:30.938803 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+00:37:30.938827 [info ]: Finished rendering [  0.49s] (5 nodes, 0 skipped, 0 errors)
+00:37:30.938844 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+00:37:30.946234 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+00:37:30.946317 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+00:37:30.946328 [info ]: Finished analyzing [  0.50s] (5 nodes, 0 skipped, 0 errors)
+00:37:30.957277 [info ]: Cached model count updated: 4 models (accurate)
+00:37:37.966586 [info ]: Started loading project
+00:37:37.967658 [info ]: Loading ~/.dbt/profiles.yml
+00:37:37.975346 [info ]: Started parsing
+00:37:37.997403 [info ]: Finished loading project [  0.03s]
+00:37:38.006968 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:11:27
+00:37:38.055588 [info ]: Finished parsing [  0.08s]
+00:37:38.056939 [info ]: Cached model count updated: 4 models (estimate)
+00:37:38.056951 [info ]: Cached model count updated: 4 models (accurate)
+00:37:38.056981 [info ]: Started scheduling
+00:37:38.057019 [info ]: Finished scheduling [  0.00s]
+00:37:38.057224 [warn ]: dbt1000: The selection criterion '' does not match any enabled nodes
+00:37:38.057237 [warn ]: dbt1000: Nothing to do. Try checking your model configs and model specification args
+00:37:38.176297 [info ]: Started building task graph
+00:37:38.176365 [info ]: Finished building task graph [  0.00s]
+00:37:38.176523 [debug]: Incremental compilation - 0 nodes selected: {}
+00:37:38.179724 [info ]: Cached model count updated: 4 models (accurate)
+00:42:30.709871 [info ]: Started loading project
+00:42:30.711138 [info ]: Loading ~/.dbt/profiles.yml
+00:42:30.716589 [info ]: Started loading project
+00:42:30.716989 [info ]: Loading ~/.dbt/profiles.yml
+00:42:30.717038 [info ]: Finished loading project [  0.01s]
+00:42:31.107943 [info ]: Finished loading project [  0.39s]
+00:42:31.108166 [info ]: Started parsing
+00:42:31.157372 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:11:27
+00:42:31.239516 [info ]: Finished parsing [  0.13s]
+00:42:31.241243 [info ]: Cached model count updated: 4 models (estimate)
+00:42:31.241262 [info ]: Cached model count updated: 4 models (accurate)
+00:42:31.241415 [info ]: Started scheduling
+00:42:31.241984 [info ]: Finished scheduling [  0.00s]
+00:42:31.793510 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+00:42:32.278104 [info ]: Started building task graph
+00:42:32.278236 [info ]: Finished building task graph [  0.00s]
+00:42:32.278393 [info ]: Started rendering (5 nodes)
+00:42:32.278411 [info ]: Started model public_retail_silver.silver_stores
+00:42:32.278420 [debug]: Started rendering model public_retail_silver.silver_stores
+00:42:32.278433 [info ]: Started model public_retail_silver.silver_products
+00:42:32.278438 [debug]: Started rendering model public_retail_silver.silver_products
+00:42:32.279583 [info ]: Started analyzing (5 nodes)
+00:42:32.279612 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+00:42:32.279621 [debug]: Started analyzing model public_retail_silver.silver_products
+00:42:32.280992 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+00:42:32.281011 [debug]: Started analyzing model public_retail_silver.silver_stores
+00:42:32.281596 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+00:42:32.281621 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+00:42:32.281636 [info ]: Started snapshot retail_silver.products_snapshot
+00:42:32.281643 [debug]: Started rendering snapshot retail_silver.products_snapshot
+00:42:32.282104 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+00:42:32.282117 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+00:42:32.282128 [info ]: Started model public_retail_silver.silver_sales
+00:42:32.282136 [debug]: Started rendering model public_retail_silver.silver_sales
+00:42:32.282453 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+00:42:32.282455 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:42:32.283353 [info ]:  Succeeded [-------] snapshot retail_silver.products_snapshot (table)
+00:42:32.283368 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:42:32.283620 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+00:42:32.283632 [debug]: Started analyzing model public_retail_silver.silver_sales
+00:42:32.763569 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+00:42:33.085851 [info ]:  Succeeded [  0.80s] model public_retail_silver.silver_sales (incremental)
+00:42:33.085905 [debug]: Finished analyzing [  0.80s] model public_retail_silver.silver_sales [success]
+00:42:33.085949 [info ]: Started model public_retail_gold.revenue_by_store
+00:42:33.085969 [debug]: Started rendering model public_retail_gold.revenue_by_store
+00:42:33.087727 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+00:42:33.087731 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+00:42:33.087745 [info ]: Finished rendering [  0.81s] (5 nodes, 0 skipped, 0 errors)
+00:42:33.098016 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+00:42:33.098060 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+00:42:33.098070 [info ]: Finished analyzing [  0.82s] (5 nodes, 0 skipped, 0 errors)
+00:42:33.116147 [info ]: Cached model count updated: 4 models (accurate)
+00:42:43.146087 [info ]: Started loading project
+00:42:43.147200 [info ]: Loading ~/.dbt/profiles.yml
+00:42:43.151116 [info ]: Started loading project
+00:42:43.151368 [info ]: Loading ~/.dbt/profiles.yml
+00:42:43.151406 [info ]: Finished loading project [  0.01s]
+00:42:43.469100 [warn ]: dbt1065: Package 'dbt_utils' requires dbt version [>=1.2.0, <2.0.0], but current version is 2.0.0-preview.92. This package may not be compatible with your dbt version.
+00:42:43.469632 [info ]: Installing packages
+00:42:43.471446 [info ]: Installing dbt-labs/dbt_utils
+00:42:43.472079 [warn ]: dbt1065: Updated version available for dbt_utils@0.9.6: 1.3.3
+00:42:44.167622 [info ]:  Installed dbt-labs/dbt_utils: 0.9.6
+00:42:44.168358 [info ]:  Installed 1 package
+00:42:44.179331 [info ]: Finished loading project [  1.03s]
+00:42:44.179520 [info ]: Started parsing
+00:42:44.378599 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:11:27
+00:42:44.381135 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__Quantity_0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__Quantity_0.sql:1:1
+00:42:44.382894 [info ]: Finished parsing [  0.20s]
+00:42:44.383129 [info ]: Cached model count updated: 4 models (estimate)
+00:42:44.383137 [info ]: Cached model count updated: 4 models (accurate)
+00:42:44.383158 [info ]: Started scheduling
+00:42:44.383218 [info ]: Finished scheduling [  0.00s]
+00:42:44.749383 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+00:42:45.164669 [info ]: Started loading project
+00:42:45.165737 [info ]: Loading ~/.dbt/profiles.yml
+00:42:45.401152 [info ]: Started parsing
+00:42:45.447699 [info ]: Finished loading project [  0.28s]
+00:42:45.457651 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:11:27
+00:42:45.459814 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__Quantity_0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__Quantity_0.sql:1:1
+00:42:45.469437 [info ]: Finished parsing [  0.07s]
+00:42:45.469752 [info ]: Cached model count updated: 4 models (estimate)
+00:42:45.469760 [info ]: Cached model count updated: 4 models (accurate)
+00:42:45.469779 [info ]: Started scheduling
+00:42:45.469843 [info ]: Finished scheduling [  0.00s]
+00:42:45.903366 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+00:42:46.364337 [info ]: Started building task graph
+00:42:46.364444 [info ]: Finished building task graph [  0.00s]
+00:42:46.364574 [info ]: Started rendering (5 nodes)
+00:42:46.364588 [info ]: Started model public_retail_silver.silver_stores
+00:42:46.364595 [debug]: Started rendering model public_retail_silver.silver_stores
+00:42:46.364607 [info ]: Started model public_retail_silver.silver_products
+00:42:46.364612 [debug]: Started rendering model public_retail_silver.silver_products
+00:42:46.365663 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+00:42:46.365680 [info ]: Started analyzing (5 nodes)
+00:42:46.365684 [debug]: Started analyzing model public_retail_silver.silver_products
+00:42:46.365805 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+00:42:46.365828 [debug]: Started analyzing model public_retail_silver.silver_stores
+00:42:46.368044 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+00:42:46.368068 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+00:42:46.368426 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+00:42:46.368436 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+00:42:46.368449 [info ]: Started snapshot retail_silver.products_snapshot
+00:42:46.368457 [debug]: Started rendering snapshot retail_silver.products_snapshot
+00:42:46.368469 [info ]: Started model public_retail_silver.silver_sales
+00:42:46.368474 [debug]: Started rendering model public_retail_silver.silver_sales
+00:42:46.369304 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+00:42:46.369306 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:42:46.369595 [debug]: Started analyzing model public_retail_silver.silver_sales
+00:42:46.369598 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+00:42:46.370261 [info ]:  Succeeded [-------] snapshot retail_silver.products_snapshot (table)
+00:42:46.370272 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:42:46.701907 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+00:42:46.879007 [info ]:  Succeeded [  0.51s] model public_retail_silver.silver_sales (incremental)
+00:42:46.879065 [debug]: Finished analyzing [  0.51s] model public_retail_silver.silver_sales [success]
+00:42:46.879133 [info ]: Started model public_retail_gold.revenue_by_store
+00:42:46.879154 [debug]: Started rendering model public_retail_gold.revenue_by_store
+00:42:46.880789 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+00:42:46.880799 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+00:42:46.880813 [info ]: Finished rendering [  0.52s] (5 nodes, 0 skipped, 0 errors)
+00:42:46.890359 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+00:42:46.890384 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+00:42:46.890391 [info ]: Finished analyzing [  0.52s] (5 nodes, 0 skipped, 0 errors)
+00:42:46.900173 [info ]: Cached model count updated: 4 models (accurate)
+00:45:14.387714 [info ]: Started loading project
+00:45:14.389096 [info ]: Loading ~/.dbt/profiles.yml
+00:45:14.397448 [info ]: Started loading project
+00:45:14.398259 [info ]: Loading ~/.dbt/profiles.yml
+00:45:14.398362 [info ]: Finished loading project [  0.01s]
+00:45:14.624261 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+00:45:14.636067 [info ]: Started parsing
+00:45:14.690322 [info ]: Finished loading project [  0.29s]
+00:45:14.702777 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:11:27
+00:45:14.705010 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__QUANTITY_0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__QUANTITY_0.sql:1:1
+00:45:14.707048 [info ]: Finished parsing [  0.07s]
+00:45:14.707348 [info ]: Cached model count updated: 4 models (estimate)
+00:45:14.707356 [info ]: Cached model count updated: 4 models (accurate)
+00:45:14.707383 [info ]: Started scheduling
+00:45:14.707448 [info ]: Finished scheduling [  0.00s]
+00:45:15.230017 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+00:45:15.772511 [info ]: Started building task graph
+00:45:15.772608 [info ]: Finished building task graph [  0.00s]
+00:45:15.772707 [info ]: Started rendering (5 nodes)
+00:45:15.772720 [info ]: Started model public_retail_silver.silver_stores
+00:45:15.772726 [debug]: Started rendering model public_retail_silver.silver_stores
+00:45:15.772738 [info ]: Started model public_retail_silver.silver_products
+00:45:15.772743 [debug]: Started rendering model public_retail_silver.silver_products
+00:45:15.774592 [info ]: Started analyzing (5 nodes)
+00:45:15.774596 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+00:45:15.774612 [debug]: Started analyzing model public_retail_silver.silver_products
+00:45:15.774802 [debug]: Started analyzing model public_retail_silver.silver_stores
+00:45:15.774812 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+00:45:15.776225 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+00:45:15.776246 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+00:45:15.776256 [info ]: Started snapshot retail_silver.products_snapshot
+00:45:15.776263 [debug]: Started rendering snapshot retail_silver.products_snapshot
+00:45:15.776572 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+00:45:15.776585 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+00:45:15.776595 [info ]: Started model public_retail_silver.silver_sales
+00:45:15.776603 [debug]: Started rendering model public_retail_silver.silver_sales
+00:45:15.776920 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+00:45:15.776922 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:45:15.777630 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+00:45:15.777632 [debug]: Started analyzing model public_retail_silver.silver_sales
+00:45:15.778076 [info ]:  Succeeded [  0.00s] snapshot retail_silver.products_snapshot (table)
+00:45:15.778090 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+00:45:16.088581 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+00:45:16.260662 [info ]:  Succeeded [  0.48s] model public_retail_silver.silver_sales (incremental)
+00:45:16.260714 [debug]: Finished analyzing [  0.48s] model public_retail_silver.silver_sales [success]
+00:45:16.260754 [info ]: Started model public_retail_gold.revenue_by_store
+00:45:16.260778 [debug]: Started rendering model public_retail_gold.revenue_by_store
+00:45:16.263162 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+00:45:16.263191 [info ]: Finished rendering [  0.49s] (5 nodes, 0 skipped, 0 errors)
+00:45:16.263233 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+00:45:16.272259 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+00:45:16.272299 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+00:45:16.272310 [info ]: Finished analyzing [  0.50s] (5 nodes, 0 skipped, 0 errors)
+00:45:16.283968 [info ]: Cached model count updated: 4 models (accurate)
+00:46:03.492870 [info ]: Started loading project
+00:46:03.520726 [info ]: Loading ~/.dbt/profiles.yml
+00:46:03.571408 [info ]: Started parsing
+00:46:03.602930 [info ]: Finished loading project [  0.11s]
+00:46:03.635110 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:16:27
+00:46:03.641869 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__QUANTITY_0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__QUANTITY_0.sql:1:1
+00:46:03.648291 [info ]: Finished parsing [  0.08s]
+00:46:03.651999 [info ]: Cached model count updated: 4 models (estimate)
+00:46:03.652009 [info ]: Cached model count updated: 4 models (accurate)
+00:46:03.652949 [info ]: Started scheduling
+00:46:03.654766 [info ]: Finished scheduling [  0.00s]
+00:46:03.654798 [warn ]: dbt1000: The selection criterion '' does not match any enabled nodes
+00:46:03.654805 [warn ]: dbt1000: Nothing to do. Try checking your model configs and model specification args
+00:46:03.879502 [info ]: Started building task graph
+00:46:03.883537 [info ]: Finished building task graph [  0.00s]
+00:46:03.888188 [debug]: Incremental compilation - 0 nodes selected: {}
+00:46:03.897764 [info ]: Cached model count updated: 4 models (accurate)
+00:47:00.150745 [info ]: Started loading project
+00:47:00.152768 [info ]: Loading ~/.dbt/profiles.yml
+00:47:00.165999 [info ]: Started parsing
+00:47:00.191926 [info ]: Finished loading project [  0.04s]
+00:47:00.196764 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:16:27
+00:47:00.212986 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/expression_is_true_silver_sale_732a71480ff147ff44da7edabe06a90f.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/expression_is_true_silver_sale_732a71480ff147ff44da7edabe06a90f.sql:1:1
+00:47:00.216299 [info ]: Finished parsing [  0.05s]
+00:47:00.217617 [info ]: Cached model count updated: 4 models (estimate)
+00:47:00.217628 [info ]: Cached model count updated: 4 models (accurate)
+00:47:00.217667 [info ]: Started scheduling
+00:47:00.217715 [info ]: Finished scheduling [  0.00s]
+00:47:00.217726 [warn ]: dbt1000: The selection criterion '' does not match any enabled nodes
+00:47:00.217732 [warn ]: dbt1000: Nothing to do. Try checking your model configs and model specification args
+00:47:00.427611 [info ]: Started building task graph
+00:47:00.427675 [info ]: Finished building task graph [  0.00s]
+00:47:00.427819 [debug]: Incremental compilation - 0 nodes selected: {}
+00:47:00.436064 [info ]: Cached model count updated: 4 models (accurate)
+00:48:35.794180 [info ]: Started loading project
+00:48:35.795897 [info ]: Loading ~/.dbt/profiles.yml
+00:48:35.836501 [info ]: Started parsing
+00:48:35.872931 [info ]: Finished loading project [  0.08s]
+00:48:35.881673 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:14:27
+00:48:35.889431 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+00:48:35.891784 [info ]: Finished parsing [  0.06s]
+00:48:35.893685 [info ]: Cached model count updated: 4 models (estimate)
+00:48:35.893696 [info ]: Cached model count updated: 4 models (accurate)
+00:48:35.893745 [info ]: Started scheduling
+00:48:35.893803 [info ]: Finished scheduling [  0.00s]
+00:48:35.893814 [warn ]: dbt1000: The selection criterion '' does not match any enabled nodes
+00:48:35.893821 [warn ]: dbt1000: Nothing to do. Try checking your model configs and model specification args
+00:48:36.396154 [info ]: Started building task graph
+00:48:36.396216 [info ]: Finished building task graph [  0.00s]
+00:48:36.396362 [debug]: Incremental compilation - 0 nodes selected: {}
+00:48:36.403699 [info ]: Cached model count updated: 4 models (accurate)
+10:19:33.610092 [info ]: Started loading project
+10:19:33.640908 [info ]: Loading ~/.dbt/profiles.yml
+10:19:33.696894 [info ]: Started loading project
+10:19:33.697234 [info ]: Loading ~/.dbt/profiles.yml
+10:19:33.697756 [info ]: Finished loading project [  0.09s]
+10:19:34.034102 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+10:19:34.059920 [info ]: Started parsing
+10:19:34.126026 [info ]: Finished loading project [  0.43s]
+10:19:34.185459 [info ]: Finished parsing [  0.13s]
+10:19:34.188153 [info ]: Cached model count updated: 4 models (estimate)
+10:19:34.188168 [info ]: Cached model count updated: 4 models (accurate)
+10:19:34.189734 [info ]: Started scheduling
+10:19:34.191378 [info ]: Finished scheduling [  0.00s]
+10:19:35.378446 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+10:19:36.207926 [info ]: Started building task graph
+10:19:36.211996 [info ]: Finished building task graph [  0.00s]
+10:19:36.219058 [info ]: Started rendering (5 nodes)
+10:19:36.219838 [info ]: Started model public_retail_silver.silver_stores
+10:19:36.220351 [debug]: Started rendering model public_retail_silver.silver_stores
+10:19:36.220569 [info ]: Started model public_retail_silver.silver_products
+10:19:36.220577 [debug]: Started rendering model public_retail_silver.silver_products
+10:19:36.227649 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_stores [success]
+10:19:36.227684 [info ]: Started analyzing (5 nodes)
+10:19:36.227692 [debug]: Started analyzing model public_retail_silver.silver_stores
+10:19:36.227704 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_products [success]
+10:19:36.227713 [debug]: Started analyzing model public_retail_silver.silver_products
+10:19:36.276941 [info ]:  Succeeded [  0.06s] model public_retail_silver.silver_products (table)
+10:19:36.277239 [debug]: Finished analyzing [  0.05s] model public_retail_silver.silver_products [success]
+10:19:36.277258 [info ]: Started snapshot retail_silver.products_snapshot
+10:19:36.277268 [debug]: Started rendering snapshot retail_silver.products_snapshot
+10:19:36.277284 [info ]:  Succeeded [  0.06s] model public_retail_silver.silver_stores (table)
+10:19:36.277592 [debug]: Finished analyzing [  0.05s] model public_retail_silver.silver_stores [success]
+10:19:36.277605 [info ]: Started model public_retail_silver.silver_sales
+10:19:36.277612 [debug]: Started rendering model public_retail_silver.silver_sales
+10:19:36.279933 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+10:19:36.279935 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:19:36.287510 [info ]:  Succeeded [  0.01s] snapshot retail_silver.products_snapshot (table)
+10:19:36.287536 [debug]: Finished analyzing [  0.01s] snapshot retail_silver.products_snapshot [success]
+10:19:36.289019 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_sales [success]
+10:19:36.289038 [debug]: Started analyzing model public_retail_silver.silver_sales
+10:19:37.205264 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+10:19:37.726515 [info ]:  Succeeded [  1.45s] model public_retail_silver.silver_sales (incremental)
+10:19:37.726547 [debug]: Finished analyzing [  1.44s] model public_retail_silver.silver_sales [success]
+10:19:37.726569 [info ]: Started model public_retail_gold.revenue_by_store
+10:19:37.726581 [debug]: Started rendering model public_retail_gold.revenue_by_store
+10:19:37.727586 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+10:19:37.727589 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+10:19:37.727616 [info ]: Finished rendering [  1.51s] (5 nodes, 0 skipped, 0 errors)
+10:19:37.734066 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+10:19:37.734087 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+10:19:37.734092 [info ]: Finished analyzing [  1.51s] (5 nodes, 0 skipped, 0 errors)
+10:19:37.755592 [info ]: Cached model count updated: 4 models (accurate)
+10:19:50.208913 [info ]: Started loading project
+10:19:50.210320 [info ]: Loading ~/.dbt/profiles.yml
+10:19:50.220395 [info ]: Started loading project
+10:19:50.221220 [info ]: Loading ~/.dbt/profiles.yml
+10:19:50.221242 [info ]: Finished loading project [  0.01s]
+10:19:50.430076 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+10:19:50.440587 [info ]: Started parsing
+10:19:50.489732 [info ]: Finished loading project [  0.27s]
+10:19:50.507953 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> tests/schema.yml:14:27
+10:19:50.527541 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:19:50.547629 [info ]: Finished parsing [  0.11s]
+10:19:50.547990 [info ]: Cached model count updated: 4 models (estimate)
+10:19:50.547999 [info ]: Cached model count updated: 4 models (accurate)
+10:19:50.548035 [info ]: Started scheduling
+10:19:50.548112 [info ]: Finished scheduling [  0.00s]
+10:19:51.049821 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+10:19:51.571383 [info ]: Started building task graph
+10:19:51.571538 [info ]: Finished building task graph [  0.00s]
+10:19:51.571686 [info ]: Started rendering (5 nodes)
+10:19:51.571703 [info ]: Started model public_retail_silver.silver_stores
+10:19:51.571713 [debug]: Started rendering model public_retail_silver.silver_stores
+10:19:51.571726 [info ]: Started model public_retail_silver.silver_products
+10:19:51.571732 [debug]: Started rendering model public_retail_silver.silver_products
+10:19:51.572680 [info ]: Started analyzing (5 nodes)
+10:19:51.572689 [debug]: Started analyzing model public_retail_silver.silver_products
+10:19:51.572680 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+10:19:51.572711 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+10:19:51.572719 [debug]: Started analyzing model public_retail_silver.silver_stores
+10:19:51.574937 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+10:19:51.574959 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+10:19:51.574969 [info ]: Started snapshot retail_silver.products_snapshot
+10:19:51.574974 [debug]: Started rendering snapshot retail_silver.products_snapshot
+10:19:51.575627 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+10:19:51.575637 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+10:19:51.575645 [info ]: Started model public_retail_silver.silver_sales
+10:19:51.575650 [debug]: Started rendering model public_retail_silver.silver_sales
+10:19:51.583305 [debug]: Finished rendering [  0.01s] snapshot retail_silver.products_snapshot [success]
+10:19:51.583307 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+10:19:51.583955 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_sales [success]
+10:19:51.583970 [debug]: Started analyzing model public_retail_silver.silver_sales
+10:19:51.584421 [info ]:  Succeeded [  0.01s] snapshot retail_silver.products_snapshot (table)
+10:19:51.584434 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:19:51.914929 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+10:19:52.093180 [info ]:  Succeeded [  0.52s] model public_retail_silver.silver_sales (incremental)
+10:19:52.093221 [debug]: Finished analyzing [  0.51s] model public_retail_silver.silver_sales [success]
+10:19:52.093250 [info ]: Started model public_retail_gold.revenue_by_store
+10:19:52.093266 [debug]: Started rendering model public_retail_gold.revenue_by_store
+10:19:52.094845 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+10:19:52.094860 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+10:19:52.094876 [info ]: Finished rendering [  0.52s] (5 nodes, 0 skipped, 0 errors)
+10:19:52.102779 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+10:19:52.102820 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+10:19:52.102830 [info ]: Finished analyzing [  0.53s] (5 nodes, 0 skipped, 0 errors)
+10:19:52.114734 [info ]: Cached model count updated: 4 models (accurate)
+10:20:05.906464 [info ]: Started loading project
+10:20:05.908245 [info ]: Loading ~/.dbt/profiles.yml
+10:20:05.918429 [info ]: Started loading project
+10:20:05.919127 [info ]: Loading ~/.dbt/profiles.yml
+10:20:05.919173 [info ]: Finished loading project [  0.01s]
+10:20:06.142639 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+10:20:06.156428 [info ]: Started parsing
+10:20:06.228961 [info ]: Finished loading project [  0.31s]
+10:20:06.239852 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> tests/schema.yml:14:27
+10:20:06.266564 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in tests/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__Quantity_0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> tests/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__Quantity_0.sql:1:1
+10:20:06.267190 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in tests/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> tests/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:20:06.267794 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in tests/generic_tests/expression_is_true_silver_sale_732a71480ff147ff44da7edabe06a90f.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> tests/generic_tests/expression_is_true_silver_sale_732a71480ff147ff44da7edabe06a90f.sql:1:1
+10:20:06.271643 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:20:06.277376 [info ]: Finished parsing [  0.12s]
+10:20:06.277655 [info ]: Cached model count updated: 4 models (estimate)
+10:20:06.277665 [info ]: Cached model count updated: 4 models (accurate)
+10:20:06.277701 [info ]: Started scheduling
+10:20:06.277776 [info ]: Finished scheduling [  0.00s]
+10:20:07.008718 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+10:20:07.729043 [info ]: Started building task graph
+10:20:07.729149 [info ]: Finished building task graph [  0.00s]
+10:20:07.729258 [info ]: Started rendering (5 nodes)
+10:20:07.729271 [info ]: Started model public_retail_silver.silver_stores
+10:20:07.729278 [debug]: Started rendering model public_retail_silver.silver_stores
+10:20:07.729290 [info ]: Started model public_retail_silver.silver_products
+10:20:07.729296 [debug]: Started rendering model public_retail_silver.silver_products
+10:20:07.730294 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+10:20:07.730776 [info ]: Started analyzing (5 nodes)
+10:20:07.730785 [debug]: Started analyzing model public_retail_silver.silver_stores
+10:20:07.730797 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+10:20:07.730808 [debug]: Started analyzing model public_retail_silver.silver_products
+10:20:07.732503 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+10:20:07.732527 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+10:20:07.732537 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+10:20:07.732546 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+10:20:07.732555 [info ]: Started snapshot retail_silver.products_snapshot
+10:20:07.732562 [debug]: Started rendering snapshot retail_silver.products_snapshot
+10:20:07.732572 [info ]: Started model public_retail_silver.silver_sales
+10:20:07.732578 [debug]: Started rendering model public_retail_silver.silver_sales
+10:20:07.733268 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+10:20:07.733269 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:20:07.733661 [debug]: Started analyzing model public_retail_silver.silver_sales
+10:20:07.733664 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+10:20:07.734228 [info ]:  Succeeded [-------] snapshot retail_silver.products_snapshot (table)
+10:20:07.734239 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:20:08.174510 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+10:20:08.355735 [info ]:  Succeeded [  0.62s] model public_retail_silver.silver_sales (incremental)
+10:20:08.355783 [debug]: Finished analyzing [  0.62s] model public_retail_silver.silver_sales [success]
+10:20:08.355820 [info ]: Started model public_retail_gold.revenue_by_store
+10:20:08.355839 [debug]: Started rendering model public_retail_gold.revenue_by_store
+10:20:08.357757 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+10:20:08.357759 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+10:20:08.357780 [info ]: Finished rendering [  0.63s] (5 nodes, 0 skipped, 0 errors)
+10:20:08.367735 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+10:20:08.367765 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+10:20:08.367772 [info ]: Finished analyzing [  0.64s] (5 nodes, 0 skipped, 0 errors)
+10:20:08.382972 [info ]: Cached model count updated: 4 models (accurate)
+10:23:24.519535 [info ]: Started loading project
+10:23:24.551762 [info ]: Loading ~/.dbt/profiles.yml
+10:23:24.592610 [info ]: Started loading project
+10:23:24.592941 [info ]: Loading ~/.dbt/profiles.yml
+10:23:24.593393 [info ]: Finished loading project [  0.07s]
+10:23:24.815293 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+10:23:24.837389 [info ]: Started parsing
+10:23:24.913112 [info ]: Finished loading project [  0.32s]
+10:23:24.970557 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> tests/schema.yml:14:27
+10:23:24.976511 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:23:24.984371 [info ]: Finished parsing [  0.15s]
+10:23:24.985461 [info ]: Cached model count updated: 4 models (estimate)
+10:23:24.985471 [info ]: Cached model count updated: 4 models (accurate)
+10:23:24.986649 [info ]: Started scheduling
+10:23:24.989021 [info ]: Finished scheduling [  0.00s]
+10:23:25.598329 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+10:23:26.135030 [info ]: Started building task graph
+10:23:26.138357 [info ]: Finished building task graph [  0.00s]
+10:23:26.142337 [info ]: Started rendering (5 nodes)
+10:23:26.142878 [info ]: Started model public_retail_silver.silver_stores
+10:23:26.143388 [debug]: Started rendering model public_retail_silver.silver_stores
+10:23:26.143595 [info ]: Started model public_retail_silver.silver_products
+10:23:26.143602 [debug]: Started rendering model public_retail_silver.silver_products
+10:23:26.151005 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_products [success]
+10:23:26.151042 [info ]: Started analyzing (5 nodes)
+10:23:26.151050 [debug]: Started analyzing model public_retail_silver.silver_products
+10:23:26.151553 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_stores [success]
+10:23:26.151563 [debug]: Started analyzing model public_retail_silver.silver_stores
+10:23:26.185015 [info ]:  Succeeded [  0.04s] model public_retail_silver.silver_products (table)
+10:23:26.185211 [debug]: Finished analyzing [  0.03s] model public_retail_silver.silver_products [success]
+10:23:26.185230 [info ]: Started snapshot retail_silver.products_snapshot
+10:23:26.185239 [debug]: Started rendering snapshot retail_silver.products_snapshot
+10:23:26.185252 [info ]:  Succeeded [  0.04s] model public_retail_silver.silver_stores (table)
+10:23:26.185263 [debug]: Finished analyzing [  0.03s] model public_retail_silver.silver_stores [success]
+10:23:26.185271 [info ]: Started model public_retail_silver.silver_sales
+10:23:26.185276 [debug]: Started rendering model public_retail_silver.silver_sales
+10:23:26.187256 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:23:26.187278 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+10:23:26.189719 [info ]:  Succeeded [  0.00s] snapshot retail_silver.products_snapshot (table)
+10:23:26.189735 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:23:26.191625 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_sales [success]
+10:23:26.191646 [debug]: Started analyzing model public_retail_silver.silver_sales
+10:23:26.723408 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+10:23:27.123560 [info ]:  Succeeded [  0.94s] model public_retail_silver.silver_sales (incremental)
+10:23:27.123599 [debug]: Finished analyzing [  0.93s] model public_retail_silver.silver_sales [success]
+10:23:27.123627 [info ]: Started model public_retail_gold.revenue_by_store
+10:23:27.123641 [debug]: Started rendering model public_retail_gold.revenue_by_store
+10:23:27.124863 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+10:23:27.124866 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+10:23:27.124880 [info ]: Finished rendering [  0.98s] (5 nodes, 0 skipped, 0 errors)
+10:23:27.132603 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+10:23:27.132627 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+10:23:27.132633 [info ]: Finished analyzing [  0.98s] (5 nodes, 0 skipped, 0 errors)
+10:23:27.147686 [info ]: Cached model count updated: 4 models (accurate)
+10:24:50.863712 [info ]: Started loading project
+10:24:50.865812 [info ]: Loading ~/.dbt/profiles.yml
+10:24:50.873151 [info ]: Started loading project
+10:24:50.874291 [info ]: Loading ~/.dbt/profiles.yml
+10:24:50.874335 [info ]: Finished loading project [  0.01s]
+10:24:51.105050 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+10:24:51.116633 [info ]: Started parsing
+10:24:51.178468 [info ]: Finished loading project [  0.31s]
+10:24:51.189274 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> tests/schema.yml:14:27
+10:24:51.191728 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in tests/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__Quantity_0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> tests/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity__Quantity_0.sql:1:1
+10:24:51.192240 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in tests/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> tests/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:24:51.192921 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in tests/generic_tests/expression_is_true_silver_sale_732a71480ff147ff44da7edabe06a90f.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> tests/generic_tests/expression_is_true_silver_sale_732a71480ff147ff44da7edabe06a90f.sql:1:1
+10:24:51.194352 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:24:51.198160 [info ]: Finished parsing [  0.08s]
+10:24:51.198472 [info ]: Cached model count updated: 4 models (estimate)
+10:24:51.198480 [info ]: Cached model count updated: 4 models (accurate)
+10:24:51.198511 [info ]: Started scheduling
+10:24:51.198584 [info ]: Finished scheduling [  0.00s]
+10:24:51.683599 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+10:24:52.138617 [info ]: Started building task graph
+10:24:52.138740 [info ]: Finished building task graph [  0.00s]
+10:24:52.138885 [info ]: Started rendering (5 nodes)
+10:24:52.138906 [info ]: Started model public_retail_silver.silver_stores
+10:24:52.138917 [debug]: Started rendering model public_retail_silver.silver_stores
+10:24:52.138931 [info ]: Started model public_retail_silver.silver_products
+10:24:52.138937 [debug]: Started rendering model public_retail_silver.silver_products
+10:24:52.140018 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+10:24:52.140039 [info ]: Started analyzing (5 nodes)
+10:24:52.140046 [debug]: Started analyzing model public_retail_silver.silver_products
+10:24:52.140057 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+10:24:52.140065 [debug]: Started analyzing model public_retail_silver.silver_stores
+10:24:52.142017 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+10:24:52.142037 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+10:24:52.142048 [info ]: Started snapshot retail_silver.products_snapshot
+10:24:52.142053 [debug]: Started rendering snapshot retail_silver.products_snapshot
+10:24:52.142164 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+10:24:52.142175 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+10:24:52.142184 [info ]: Started model public_retail_silver.silver_sales
+10:24:52.142190 [debug]: Started rendering model public_retail_silver.silver_sales
+10:24:52.142685 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+10:24:52.142687 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:24:52.143144 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+10:24:52.143145 [debug]: Started analyzing model public_retail_silver.silver_sales
+10:24:52.143990 [info ]:  Succeeded [  0.00s] snapshot retail_silver.products_snapshot (table)
+10:24:52.144002 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:24:52.446677 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+10:24:52.585670 [info ]:  Succeeded [  0.44s] model public_retail_silver.silver_sales (incremental)
+10:24:52.585695 [debug]: Finished analyzing [  0.44s] model public_retail_silver.silver_sales [success]
+10:24:52.585712 [info ]: Started model public_retail_gold.revenue_by_store
+10:24:52.585721 [debug]: Started rendering model public_retail_gold.revenue_by_store
+10:24:52.586698 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+10:24:52.586711 [info ]: Finished rendering [  0.45s] (5 nodes, 0 skipped, 0 errors)
+10:24:52.586722 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+10:24:52.591923 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+10:24:52.591953 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+10:24:52.591959 [info ]: Finished analyzing [  0.45s] (5 nodes, 0 skipped, 0 errors)
+10:24:52.598762 [info ]: Cached model count updated: 4 models (accurate)
+10:25:35.955967 [info ]: Started loading project
+10:25:35.957861 [info ]: Loading ~/.dbt/profiles.yml
+10:25:35.964047 [info ]: Started loading project
+10:25:35.964437 [info ]: Loading ~/.dbt/profiles.yml
+10:25:35.964464 [info ]: Finished loading project [  0.01s]
+10:25:36.199087 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+10:25:36.211722 [info ]: Started parsing
+10:25:36.272968 [info ]: Finished loading project [  0.31s]
+10:25:36.281637 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> tests/schema.yml:14:27
+10:25:36.283714 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:25:36.288806 [info ]: Finished parsing [  0.08s]
+10:25:36.289237 [info ]: Cached model count updated: 4 models (estimate)
+10:25:36.289248 [info ]: Cached model count updated: 4 models (accurate)
+10:25:36.289291 [info ]: Started scheduling
+10:25:36.289364 [info ]: Finished scheduling [  0.00s]
+10:25:36.789618 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+10:25:37.334646 [info ]: Started building task graph
+10:25:37.334740 [info ]: Finished building task graph [  0.00s]
+10:25:37.334850 [info ]: Started rendering (5 nodes)
+10:25:37.334862 [info ]: Started model public_retail_silver.silver_stores
+10:25:37.334869 [debug]: Started rendering model public_retail_silver.silver_stores
+10:25:37.334881 [info ]: Started model public_retail_silver.silver_products
+10:25:37.334886 [debug]: Started rendering model public_retail_silver.silver_products
+10:25:37.336003 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+10:25:37.336009 [info ]: Started analyzing (5 nodes)
+10:25:37.336015 [debug]: Started analyzing model public_retail_silver.silver_stores
+10:25:37.336034 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+10:25:37.336043 [debug]: Started analyzing model public_retail_silver.silver_products
+10:25:37.337804 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+10:25:37.337833 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+10:25:37.337848 [info ]: Started snapshot retail_silver.products_snapshot
+10:25:37.337857 [debug]: Started rendering snapshot retail_silver.products_snapshot
+10:25:37.337925 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+10:25:37.337938 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+10:25:37.337950 [info ]: Started model public_retail_silver.silver_sales
+10:25:37.337959 [debug]: Started rendering model public_retail_silver.silver_sales
+10:25:37.338688 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+10:25:37.338690 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:25:37.338957 [debug]: Started analyzing model public_retail_silver.silver_sales
+10:25:37.338958 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+10:25:37.339810 [info ]:  Succeeded [  0.00s] snapshot retail_silver.products_snapshot (table)
+10:25:37.339874 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:25:38.060283 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+10:25:38.635417 [info ]:  Succeeded [  1.30s] model public_retail_silver.silver_sales (incremental)
+10:25:38.635468 [debug]: Finished analyzing [  1.30s] model public_retail_silver.silver_sales [success]
+10:25:38.635505 [info ]: Started model public_retail_gold.revenue_by_store
+10:25:38.635522 [debug]: Started rendering model public_retail_gold.revenue_by_store
+10:25:38.637276 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+10:25:38.637283 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+10:25:38.637354 [info ]: Finished rendering [  1.30s] (5 nodes, 0 skipped, 0 errors)
+10:25:38.647355 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+10:25:38.647401 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+10:25:38.647412 [info ]: Finished analyzing [  1.31s] (5 nodes, 0 skipped, 0 errors)
+10:25:38.659008 [info ]: Cached model count updated: 4 models (accurate)
+10:26:07.459271 [info ]: Started loading project
+10:26:07.460532 [info ]: Loading ~/.dbt/profiles.yml
+10:26:07.469843 [info ]: Started loading project
+10:26:07.470851 [info ]: Loading ~/.dbt/profiles.yml
+10:26:07.470991 [info ]: Finished loading project [  0.01s]
+10:26:07.680541 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+10:26:07.694850 [info ]: Started parsing
+10:26:07.756325 [info ]: Finished loading project [  0.29s]
+10:26:07.766148 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:14:27
+10:26:07.768234 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:26:07.770953 [info ]: Finished parsing [  0.08s]
+10:26:07.771338 [info ]: Cached model count updated: 4 models (estimate)
+10:26:07.771346 [info ]: Cached model count updated: 4 models (accurate)
+10:26:07.771377 [info ]: Started scheduling
+10:26:07.771443 [info ]: Finished scheduling [  0.00s]
+10:26:08.269220 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+10:26:08.797099 [info ]: Started building task graph
+10:26:08.797198 [info ]: Finished building task graph [  0.00s]
+10:26:08.797307 [info ]: Started rendering (5 nodes)
+10:26:08.797320 [info ]: Started model public_retail_silver.silver_stores
+10:26:08.797326 [debug]: Started rendering model public_retail_silver.silver_stores
+10:26:08.797337 [info ]: Started model public_retail_silver.silver_products
+10:26:08.797342 [debug]: Started rendering model public_retail_silver.silver_products
+10:26:08.798351 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_products [success]
+10:26:08.798371 [info ]: Started analyzing (5 nodes)
+10:26:08.798377 [debug]: Started analyzing model public_retail_silver.silver_products
+10:26:08.798389 [debug]: Started analyzing model public_retail_silver.silver_stores
+10:26:08.798391 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_stores [success]
+10:26:08.800253 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_products (table)
+10:26:08.800271 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_products [success]
+10:26:08.800284 [info ]: Started snapshot retail_silver.products_snapshot
+10:26:08.800289 [debug]: Started rendering snapshot retail_silver.products_snapshot
+10:26:08.800569 [info ]:  Succeeded [  0.00s] model public_retail_silver.silver_stores (table)
+10:26:08.800581 [debug]: Finished analyzing [  0.00s] model public_retail_silver.silver_stores [success]
+10:26:08.800591 [info ]: Started model public_retail_silver.silver_sales
+10:26:08.800596 [debug]: Started rendering model public_retail_silver.silver_sales
+10:26:08.801810 [debug]: Finished rendering [  0.00s] model public_retail_silver.silver_sales [success]
+10:26:08.801831 [debug]: Started analyzing model public_retail_silver.silver_sales
+10:26:08.801844 [debug]: Finished rendering [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:26:08.801853 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+10:26:08.810973 [info ]:  Succeeded [  0.01s] snapshot retail_silver.products_snapshot (table)
+10:26:08.810997 [debug]: Finished analyzing [  0.01s] snapshot retail_silver.products_snapshot [success]
+10:26:09.230884 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+10:26:09.518246 [info ]:  Succeeded [  0.72s] model public_retail_silver.silver_sales (incremental)
+10:26:09.518295 [debug]: Finished analyzing [  0.72s] model public_retail_silver.silver_sales [success]
+10:26:09.518330 [info ]: Started model public_retail_gold.revenue_by_store
+10:26:09.518346 [debug]: Started rendering model public_retail_gold.revenue_by_store
+10:26:09.519875 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+10:26:09.519892 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+10:26:09.519910 [info ]: Finished rendering [  0.72s] (5 nodes, 0 skipped, 0 errors)
+10:26:09.530503 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+10:26:09.530542 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+10:26:09.530552 [info ]: Finished analyzing [  0.73s] (5 nodes, 0 skipped, 0 errors)
+10:26:09.542698 [info ]: Cached model count updated: 4 models (accurate)
+10:31:02.789331 [info ]: Started loading project
+10:31:02.815280 [info ]: Loading ~/.dbt/profiles.yml
+10:31:02.854679 [info ]: Started loading project
+10:31:02.855184 [info ]: Loading ~/.dbt/profiles.yml
+10:31:02.855552 [info ]: Finished loading project [  0.07s]
+10:31:03.079312 [warn ]: dbt1041: Old format package-lock.yml file found. Please provide package definitions.
+10:31:03.102302 [info ]: Started parsing
+10:31:03.164507 [info ]: Finished loading project [  0.31s]
+10:31:03.209475 [error]: dbt0102: Deprecated test arguments: ["expression"] at top-level detected. Please migrate to the new format under the 'arguments' field: https://docs.getdbt.com/reference/deprecations#missingargumentspropertyingenerictestdeprecation.
+  --> models/schema.yml:14:27
+10:31:03.214821 [error]: dbt1501: Failed to render SQL unknown function: In dispatch: No macro named 'test_expression_is_true' found within namespace: 'dbt_utils'
+    Searched for: 'netflix.snowflake__test_expression_is_true', 'netflix.snowflake__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.default__test_expression_is_true', 'netflix.test_expression_is_true', 'netflix.test_expression_is_true'
+(in target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1)
+(in dbt_packages/dbt_utils/macros/generic_tests/expression_is_true.sql:4:29)
+  --> target/generic_tests/dbt_utils_expression_is_true_silver_sales_Quantity___0.sql:1:1
+10:31:03.219193 [info ]: Finished parsing [  0.12s]
+10:31:03.220422 [info ]: Cached model count updated: 4 models (estimate)
+10:31:03.220431 [info ]: Cached model count updated: 4 models (accurate)
+10:31:03.221482 [info ]: Started scheduling
+10:31:03.223276 [info ]: Finished scheduling [  0.00s]
+10:31:03.355796 [info ]: Loading ~/.dbt/profiles.yml
+10:31:04.496153 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "RETAIL_DB"."PUBLIC_RETAIL_SILVER" LIMIT 10000
+10:31:05.612451 [info ]: Started building task graph
+10:31:05.615592 [info ]: Finished building task graph [  0.00s]
+10:31:05.620153 [info ]: Started rendering (5 nodes)
+10:31:05.621220 [info ]: Started model public_retail_silver.silver_stores
+10:31:05.621467 [debug]: Started rendering model public_retail_silver.silver_stores
+10:31:05.621681 [info ]: Started model public_retail_silver.silver_products
+10:31:05.621688 [debug]: Started rendering model public_retail_silver.silver_products
+10:31:05.628735 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_products [success]
+10:31:05.628776 [info ]: Started analyzing (5 nodes)
+10:31:05.628784 [debug]: Started analyzing model public_retail_silver.silver_products
+10:31:05.628798 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_stores [success]
+10:31:05.628806 [debug]: Started analyzing model public_retail_silver.silver_stores
+10:31:05.682624 [info ]:  Succeeded [  0.06s] model public_retail_silver.silver_stores (table)
+10:31:05.682884 [debug]: Finished analyzing [  0.05s] model public_retail_silver.silver_stores [success]
+10:31:05.683044 [info ]:  Succeeded [  0.06s] model public_retail_silver.silver_products (table)
+10:31:05.683053 [debug]: Finished analyzing [  0.05s] model public_retail_silver.silver_products [success]
+10:31:05.683065 [info ]: Started snapshot retail_silver.products_snapshot
+10:31:05.683074 [debug]: Started rendering snapshot retail_silver.products_snapshot
+10:31:05.683088 [info ]: Started model public_retail_silver.silver_sales
+10:31:05.683096 [debug]: Started rendering model public_retail_silver.silver_sales
+10:31:05.693109 [debug]: Finished rendering [  0.01s] model public_retail_silver.silver_sales [success]
+10:31:05.693129 [debug]: Started analyzing model public_retail_silver.silver_sales
+10:31:05.693278 [debug]: Finished rendering [  0.01s] snapshot retail_silver.products_snapshot [success]
+10:31:05.693292 [debug]: Started analyzing snapshot retail_silver.products_snapshot
+10:31:05.695566 [info ]:  Succeeded [  0.01s] snapshot retail_silver.products_snapshot (table)
+10:31:05.695585 [debug]: Finished analyzing [  0.00s] snapshot retail_silver.products_snapshot [success]
+10:31:06.600115 [debug]: Query executed on node model.netflix.silver_sales:
+describe table "RETAIL_DB"."PUBLIC_RETAIL_SILVER"."SILVER_SALES"
+10:31:06.756202 [info ]:  Succeeded [  1.07s] model public_retail_silver.silver_sales (incremental)
+10:31:06.756236 [debug]: Finished analyzing [  1.06s] model public_retail_silver.silver_sales [success]
+10:31:06.756258 [info ]: Started model public_retail_gold.revenue_by_store
+10:31:06.756272 [debug]: Started rendering model public_retail_gold.revenue_by_store
+10:31:06.757287 [debug]: Started analyzing model public_retail_gold.revenue_by_store
+10:31:06.757286 [debug]: Finished rendering [  0.00s] model public_retail_gold.revenue_by_store [success]
+10:31:06.757300 [info ]: Finished rendering [  1.14s] (5 nodes, 0 skipped, 0 errors)
+10:31:06.765107 [info ]:  Succeeded [  0.01s] model public_retail_gold.revenue_by_store (table)
+10:31:06.765137 [debug]: Finished analyzing [  0.01s] model public_retail_gold.revenue_by_store [success]
+10:31:06.765144 [info ]: Finished analyzing [  1.14s] (5 nodes, 0 skipped, 0 errors)
+10:31:06.777440 [info ]: Cached model count updated: 4 models (accurate)

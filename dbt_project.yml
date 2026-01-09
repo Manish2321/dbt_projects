@@ -1,0 +1,22 @@
+name: 'netflix'
+version: '1.0'
+config-version: 2
+
+profile: 'netflix'
+
+model-paths: ['models']
+macro-paths: ['macros']
+snapshot-paths: ['snapshots']
+test-paths: ['tests']
+seed-paths: ['seeds']
+
+target-path: 'target'
+
+models:
+  netflix:
+    bronze:
+      +schema: retail_bronze    # future models in bronze
+    silver:
+      +schema: retail_silver    # your current silver models
+    gold:
+      +schema: retail_gold      # future models in gold

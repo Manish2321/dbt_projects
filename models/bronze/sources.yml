@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: retail_bronze
+    database: RETAIL_DB
+    schema: retail_bronze
+    tables:
+      - name: products_raw
+      - name: sales_raw
+      - name: stores_raw

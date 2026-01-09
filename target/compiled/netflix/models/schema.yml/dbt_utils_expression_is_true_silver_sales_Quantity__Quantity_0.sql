@@ -1,0 +1,12 @@
+
+
+with meet_condition as (
+    select * from RETAIL_DB.public_retail_silver.silver_sales where 1=1
+)
+
+select
+    *
+from meet_condition
+
+where not(Quantity QUANTITY > 0)
+

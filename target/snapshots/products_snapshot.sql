@@ -1,0 +1,1 @@
+{{ snapshot_products_snapshot() }}
