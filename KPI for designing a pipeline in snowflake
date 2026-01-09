@@ -1,0 +1,95 @@
+Objective
+
+Design and implement a robust pipeline in Snowflake with DBT covering Bronze → Silver → Gold layers, handling data quality issues, incremental loads, and slowly changing dimensions.
+Input Files
+https://drive.google.com/file/d/1eEtFDvwC1AMrfBU72Mids4GrDSCReCIo/view?usp=drive_link
+Tasks
+1) Bronze Layer (Raw Load)
+Load CSVs into Snowflake raw tables under schema retail_bronze.
+
+
+No transformations here.
+
+
+2) Silver Layer (Cleaning & Standardization)
+Schema: retail_silver
+
+
+Apply transformations:
+
+
+Recalculate Total_Amount = Quantity * Price (ignore wrong input values).
+Deduplicate rows on Sale_ID.
+Enforce referential integrity (drop or mark sales where Product_ID or Store_ID doesn’t exist).
+Standardize Sale_Date to YYYY-MM-DD.
+Produce silver_sales, silver_products, silver_stores.
+
+
+
+
+3) Gold Layer (Analytics)
+Schema: retail_gold
+Create DBT models for:
+Total revenue & quantity by store
+Revenue by product and category
+Revenue by state
+Top 5 products by revenue (ranked using window functions)
+Daily sales trends with a running total of revenue per store
+4) dbt Features to Implement
+Incremental Models (Watermarking):
+
+
+Use Sale_Date or Sale_ID to process only new data from sales_delta.csv.
+
+
+Snapshots (SCD):
+
+
+Track changes in product prices over time (products table).
+
+
+Tests:
+
+
+Sale_ID, Product_ID, Store_ID must be non-null.
+Positive Quantity and Total_Amount.
+Referential integrity between sales, stores, products.
+
+
+
+Macros:
+Create a macro for date standardization.
+Optional: macro for revenue calculation logic.
+
+
+
+5) Documentation
+Add descriptions for all dbt models and important columns.
+
+
+
+Deliverables
+Snowflake schemas and tables (Bronze, Silver, Gold).
+
+
+dbt project with:
+Models (incremental + watermarking)
+Snapshots (SCD for products)
+Tests
+Macros
+Documentation
+
+
+SQL scripts for initial and incremental loads.
+
+
+PDF report explaining:
+
+
+Approach taken
+Key transformations
+Challenges & solutions
+Screenshots of Snowflake/dbt runs
+ 
+ 
+
